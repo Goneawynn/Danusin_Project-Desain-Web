@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikasi Panitia - Danusin!</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/pembayaran-verifikasi.css">
+</head>
+<body>
+
+    <main class="page">
+
+        <section class="main-layout">
+
+            <aside class="sidebar">
+                <a href="beranda.html" class="brand">Danusin!</a>
+
+                <nav aria-label="Menu utama">
+                    <a href="verifikasi-panitia.html" class="menu-active">
+                        Verifikasi Panitia
+                    </a>
+                </nav>
+            </aside>
+
+            <section class="content verification-content">
+
+                <header class="content-header">
+                    <a href="beranda.html" class="back-button">
+                        <span>←</span> Kembali
+                    </a>
+
+                    <h1>Verifikasi Panitia</h1>
+                </header>
+
+                <section class="verification-status">
+                    <h2>♧ Status Verifikasi</h2>
+                    <p><em>Belum Terverifikasi</em></p>
+                    <p>Lengkapi data kepanitiaanmu!</p>
+                </section>
+
+                <section class="verification-card">
+                    <header class="step-heading">
+                        <span class="step-number">1.</span>
+                        <section>
+                            <h2>Daftar sebagai Penjual</h2>
+                            <p>Lengkapi informasi dasar toko dan data diri</p>
+                        </section>
+                    </header>
+                </section>
+
+                <section class="verification-card">
+                    <header class="step-heading">
+                        <span class="step-number">2.</span>
+                        <section>
+                            <h2>Unggah Dokumen Kegiatan</h2>
+                            <p>Unggah dokumen yang diperlukan sesuai ketentuan panitia</p>
+                        </section>
+                    </header>
+
+                    <form class="document-form">
+                        <section class="document-field">
+                            <label for="ktm">KTM Identitas mahasiswa</label>
+                            <label class="upload-box" for="ktm">
+                                <span>♧</span>
+                                <strong>Klik untuk unggah</strong>
+                                <small>JPG, PNG, PDF</small>
+                            </label>
+                            <input type="file" id="ktm" accept=".jpg,.jpeg,.png,.pdf">
+                        </section>
+
+                        <section class="document-field">
+                            <label for="surat">Surat izin proposal/kegiatan</label>
+                            <label class="upload-box" for="surat">
+                                <span>♧</span>
+                                <strong>Klik untuk unggah</strong>
+                                <small>JPG, PNG, PDF</small>
+                            </label>
+                            <input type="file" id="surat" accept=".jpg,.jpeg,.png,.pdf">
+                        </section>
+
+                        <section class="document-field">
+                            <label for="tambahan">Dokumen tambahan (opsional)</label>
+                            <label class="upload-box" for="tambahan">
+                                <span>♧</span>
+                                <strong>Klik untuk unggah</strong>
+                                <small>JPG, PNG, PDF</small>
+                            </label>
+                            <input type="file" id="tambahan" accept=".jpg,.jpeg,.png,.pdf">
+                        </section>
+                    </form>
+                </section>
+
+                <section class="verification-card">
+                    <header class="step-heading">
+                        <span class="step-number">3.</span>
+                        <section>
+                            <h2>Status Verifikasi</h2>
+                            <p>Pantau status verifikasi dokumen yang kamu unggah</p>
+                        </section>
+                    </header>
+
+                    <section class="progress-area">
+                        <ol class="progress-list">
+                            <li class="current">
+                                <span></span>
+                                <p>Menunggu<br>Verifikasi</p>
+                            </li>
+                            <li>
+                                <span></span>
+                                <p>Dalam<br>Verifikasi</p>
+                            </li>
+                            <li>
+                                <span></span>
+                                <p>Terverifikasi</p>
+                            </li>
+                            <li>
+                                <span></span>
+                                <p>Ditolak</p>
+                            </li>
+                        </ol>
+                    </section>
+
+                    <section class="review-info">
+                        <h3>Dokumen sedang diperiksa</h3>
+                        <p>
+                            Panitia sedang meninjau dokumen yang kamu unggah.
+                            Mohon tunggu hasil verifikasi.
+                        </p>
+                    </section>
+                </section>
+
+                <section class="verification-card final-step">
+                    <header class="step-heading">
+                        <span class="step-number">4.</span>
+                        <section>
+                            <h2>Rencana Terverifikasi</h2>
+                            <p>
+                                Setelah terverifikasi, kamu dapat mulai menjual
+                                produk di Danusin!
+                            </p>
+                        </section>
+                    </header>
+
+                    <span class="coming-soon">Belum Tersedia</span>
+                </section>
+
+            </section>
+
+        </section>
+
+        <footer class="site-footer">
+            <section class="footer-description">
+                <h2>Danusin!</h2>
+                <p class="footer-tagline">
+                    Danusan Lebih Mudah, Dukung Kegiatan Mahasiswa!
+                </p>
+                <p>
+                    Platform danusan mahasiswa untuk menemukan<br>
+                    jajanan favorit sekaligus mendukung kegiatan dan<br>
+                    kreativitas mahasiswa di kampus.
+                </p>
+            </section>
+
+            <section class="footer-download">
+                <h3>Download Our App</h3>
+                <p>Shop on the go<br>with our mobile<br>app</p>
+
+                <a href="#" class="store-button"> Download on the<br>App Store</a>
+                <a href="#" class="store-button">▶ Download from<br>Google Play</a>
+            </section>
+        </footer>
+
+    </main>
+
+</body>
+</html>
