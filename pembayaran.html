@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran — Danusin!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pembayaran.css">
+</head>
+<body>
+
+  <main class="checkout-layout">
+    <!-- Panel Kiri: Brand, Stepper & Ilustrasi -->
+    <aside class="checkout-sidebar">
+      <a href="beranda.html" class="brand-logo">Danusin!</a>
+
+      <nav class="stepper" aria-label="Tahapan pemesanan">
+        <ol>
+          <li class="step-item is-done">
+            <span class="step-number">1</span>
+            <span class="step-label">Konfirmasi titik kumpul</span>
+          </li>
+          <li class="step-item is-active">
+            <span class="step-number">2</span>
+            <span class="step-label">Pembayaran</span>
+          </li>
+        </ol>
+      </nav>
+
+      <figure class="sidebar-illustration">
+        <img src="gambar/daftar-orang.png" alt="Ilustrasi pembayaran Danusin">
+      </figure>
+    </aside>
+
+    <!-- Panel Kanan: QRIS & Countdown -->
+    <section class="checkout-content">
+      <header class="content-header">
+        <a href="pemesanan.html" class="back-btn">
+          <img src="gambar/ikon-kembali.png" alt="Kembali" class="icon-inline"> Kembali
+        </a>
+      </header>
+
+      <h1>Pembayaran</h1>
+
+      <section class="payment-grid">
+        <figure class="qr-card">
+          <img src="gambar/qris-pembayaran.png" alt="Kode QR pembayaran QRIS Danusin">
+        </figure>
+
+        <section class="payment-info">
+          <h2>Menunggu pembayaran</h2>
+          <p class="payment-amount">Rp15.000</p>
+
+          <p class="countdown-row">
+            <span>Kadaluwarsa dalam</span>
+            <output id="timer-pembayaran" class="timer-badge">14:59</output>
+            <img src="gambar/ikon-jam.png" alt="Ikon waktu" class="icon-clock">
+          </p>
+
+          <p class="due-text">
+            Jatuh tempo pada <strong id="waktu-jatuh-tempo">26 Okt 2026 8.57 AM</strong>
+          </p>
+
+          <button type="button" id="btn-simpan-qr" class="save-qr-btn">
+            <img src="gambar/ikon-unduh.png" alt="Simpan" class="icon-inline"> Simpan kode QR
+          </button>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <section class="footer-brand">
+      <h2>Danusin!</h2>
+      <p class="footer-tagline">Danusan Lebih Mudah, Dukung Kegiatan Mahasiswa!</p>
+      <p class="footer-desc">
+        Platform danusan mahasiswa untuk menemukan jajanan favorit sekaligus mendukung
+        kegiatan dan kreativitas mahasiswa di kampus.
+      </p>
+    </section>
+
+    <section class="footer-download">
+      <h3>Download Our App</h3>
+      <p>Shop on the go with our mobile app</p>
+      <ul class="store-badges">
+        <li><a href="#" class="store-badge">Download on the <strong>App Store</strong></a></li>
+        <li><a href="#" class="store-badge">Download from <strong>Google Play</strong></a></li>
+      </ul>
+    </section>
+  </footer>
+
+  <script>
+    const DURASI_DETIK = 15 * 60;
+    const timerElement = document.getElementById('timer-pembayaran');
+    const dueElement = document.getElementById('waktu-jatuh-tempo');
+    const btnSimpanQr = document.getElementById('btn-simpan-qr');
+
+    // Ambil atau buat batas waktu di sessionStorage agar tetap jalan saat kembali ke pemesanan.html
+    let deadline = Number(sessionStorage.getItem('danusin_payment_deadline'));
+    if (!deadline || isNaN(deadline)) {
+      deadline = Date.now() + DURASI_DETIK * 1000;
+      sessionStorage.setItem('danusin_payment_deadline', String(deadline));
+    }
+
+    // Tampilkan waktu jatuh tempo sesuai deadline aktif
+    const dueDate = new Date(deadline);
+    dueElement.textContent = dueDate.toLocaleString('id-ID', {
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit'
+    });
+
+    function formatTimer(totalDetik) {
+      const menit = Math.floor(totalDetik / 60);
+      const detik = totalDetik % 60;
+      return String(menit).padStart(2, '0') + ':' + String(detik).padStart(2, '0');
+    }
+
+    function updateCountdown() {
+      const sisaDetik = Math.floor((deadline - Date.now()) / 1000);
+
+      if (sisaDetik <= 0) {
+        clearInterval(intervalId);
+        sessionStorage.removeItem('danusin_payment_deadline');
+        window.location.href = 'detail-produk.html';
+        return;
+      }
+
+      timerElement.textContent = formatTimer(sisaDetik);
+    }
+
+    const intervalId = setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // Klik Simpan kode QR -> hentikan timer & masuk ke halaman Pesanan Selesai
+    btnSimpanQr.addEventListener('click', function () {
+      clearInterval(intervalId);
+      sessionStorage.removeItem('danusin_payment_deadline');
+      window.location.href = 'pesanan-selesai.html';
+    });
+  </script>
+</body>
+</html>

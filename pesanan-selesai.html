@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesanan Selesai — Danusin!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pesanan-selesai.css">
+</head>
+<body>
+
+  <main class="checkout-layout">
+    <!-- Panel Kiri: Brand, Stepper & Ilustrasi -->
+    <aside class="checkout-sidebar">
+      <a href="beranda.html" class="brand-logo">Danusin!</a>
+
+      <nav class="stepper" aria-label="Tahapan pemesanan">
+        <ol>
+          <li class="step-item is-done">
+            <span class="step-number">1</span>
+            <span class="step-label">Konfirmasi titik kumpul</span>
+          </li>
+          <li class="step-item is-done">
+            <span class="step-number">2</span>
+            <span class="step-label">Pembayaran</span>
+          </li>
+          <li class="step-item is-active">
+            <span class="step-number">3</span>
+            <span class="step-label">Pesanan Selesai</span>
+          </li>
+        </ol>
+      </nav>
+
+      <figure class="sidebar-illustration">
+        <img src="gambar/daftar-orang.png" alt="Ilustrasi pesanan selesai Danusin">
+      </figure>
+    </aside>
+
+    <!-- Panel Kanan: Ringkasan Pesanan Selesai -->
+    <section class="checkout-content">
+      <header class="done-header">
+        <h1>
+          Pesanan Selesai
+          <img src="gambar/ikon-centang.png" alt="Selesai" class="icon-done">
+        </h1>
+      </header>
+
+      <section class="done-grid">
+        <!-- Kolom QR Pengambilan -->
+        <section class="qr-column">
+          <figure class="qr-card">
+            <img src="gambar/qr-pengambilan.png" alt="Kode QR pengambilan di titik kumpul">
+          </figure>
+          <p class="scan-label">Pindai QR di Titik Kumpul</p>
+          <p class="order-code">
+            Kode <strong>5890052461</strong>
+            <img src="gambar/ikon-salin.png" alt="Salin kode" class="icon-inline">
+          </p>
+          <button type="button" class="save-qr-btn">
+            <img src="gambar/ikon-unduh.png" alt="Simpan" class="icon-inline"> Simpan kode QR
+          </button>
+        </section>
+
+        <!-- Kolom Detail Pesanan -->
+        <section class="summary-column">
+          <h2>Pesanan berhasil dibuat!</h2>
+          <p class="thank-you-text">
+            Terima kasih sudah mendukung danusan proker ini! Simpan kode QR di samping
+            dan tunjukkan saat pengambilan barang di titik kumpul.
+          </p>
+
+          <article class="summary-card">
+            <p><strong>ID Pesanan:</strong> #DN3017</p>
+            <p><strong>Nama Produk:</strong> Saynana Original</p>
+            <p><strong>Jumlah:</strong> 1</p>
+            <p><strong>Titik Kumpul (Tikum):</strong> <span id="hasil-tikum">Bundaran SFD Lantai 1</span></p>
+            <p><strong>Jadwal Pengambilan:</strong> <span id="hasil-jadwal">Kamis, 5 November 2026, 12.00 - 14.00 WIB</span></p>
+          </article>
+
+          <section class="summary-actions">
+            <button type="button" class="chat-btn">
+              Chat Penjual <img src="gambar/ikon-chat.png" alt="Chat" class="icon-inline">
+            </button>
+            <a href="beranda.html" class="orders-btn">
+              Pesanan saya <img src="gambar/ikon-lanjut.png" alt="Ke beranda" class="icon-inline">
+            </a>
+          </section>
+        </section>
+      </section>
+
+      <!-- Produk Serupa (Statis) -->
+      <section class="similar-section" aria-label="Produk yang serupa">
+        <header class="similar-header">
+          <h2>Produk yang serupa</h2>
+        </header>
+
+        <article class="similar-card">
+          <figure class="similar-image">
+            <img src="gambar/produk-risol.png" alt="Risol Mayonaise">
+          </figure>
+          <h3>Risol Mayonaise</h3>
+          <p class="similar-rating">
+            <img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-star">
+            <img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-star">
+            <img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-star">
+            <img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-star">
+            <img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-star">
+            <span>(30)</span>
+          </p>
+          <p class="similar-price">Rp5.000</p>
+          <span class="cart-static" aria-hidden="true">
+            <img src="gambar/ikon-keranjang.png" alt="Keranjang">
+          </span>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <section class="footer-brand">
+      <h2>Danusin!</h2>
+      <p class="footer-tagline">Danusan Lebih Mudah, Dukung Kegiatan Mahasiswa!</p>
+      <p class="footer-desc">
+        Platform danusan mahasiswa untuk menemukan jajanan favorit sekaligus mendukung
+        kegiatan dan kreativitas mahasiswa di kampus.
+      </p>
+    </section>
+
+    <section class="footer-download">
+      <h3>Download Our App</h3>
+      <p>Shop on the go with our mobile app</p>
+      <ul class="store-badges">
+        <li><a href="#" class="store-badge">Download on the <strong>App Store</strong></a></li>
+        <li><a href="#" class="store-badge">Download from <strong>Google Play</strong></a></li>
+      </ul>
+    </section>
+  </footer>
+
+  <script>
+    const lokasi = sessionStorage.getItem('danusin_lokasi') || 'Bundaran SFD Lantai 1';
+    const tanggal = sessionStorage.getItem('danusin_tanggal') || 'Kamis, 5 November 2026';
+    const waktu = sessionStorage.getItem('danusin_waktu') || '12.00 - 14.00';
+
+    document.getElementById('hasil-tikum').textContent = lokasi;
+    document.getElementById('hasil-jadwal').textContent = tanggal + ', ' + waktu + ' WIB';
+  </script>
+</body>
+</html>
