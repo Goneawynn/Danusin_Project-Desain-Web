@@ -1,0 +1,606 @@
+/* =========================================================
+   VARIABEL GLOBAL (:root)
+   ========================================================= */
+:root {
+  --color-primary: #6440A2;
+  --color-secondary: #AA76CB;
+  --color-accent: #D5FF00;
+  --color-surface-soft: #F4FFCB;
+  --color-white: #FFFFFF;
+  --color-text-dark: #2C1E4A;
+  --color-muted: #766991;
+  --color-heart: #E63946;
+
+  --font-main: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 6px 18px rgba(44, 30, 74, 0.16);
+  --container-max: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+.site-header {
+  max-width: var(--container-max);
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 1rem;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--color-surface-soft);
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-pill);
+}
+
+.brand-logo {
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 800;
+  font-style: italic;
+  color: var(--color-accent);
+  letter-spacing: -0.02em;
+}
+
+.search-form {
+  flex: 1 1 280px;
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-surface-soft);
+  border-radius: var(--radius-pill);
+  padding: 0.45rem 0.7rem 0.45rem 1.1rem;
+}
+
+.search-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-primary);
+}
+
+.search-form input::placeholder {
+  color: var(--color-muted);
+}
+
+.search-form button img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* =========================================================
+   LAYOUT 3 KOLOM DETAIL PRODUK
+   ========================================================= */
+.page-main {
+  max-width: var(--container-max);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0.5rem 1.5rem 3.5rem;
+  flex: 1;
+}
+
+.breadcrumb {
+  font-size: 0.85rem;
+  margin-bottom: 1.25rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.breadcrumb a {
+  color: var(--color-accent);
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr 0.85fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Kolom 1: Foto & Ulasan */
+.main-image-box {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-surface-soft);
+  margin-bottom: 0.85rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.main-image-box img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.thumb-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.thumb-btn {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 2.5px solid transparent;
+  background-color: var(--color-white);
+  padding: 0.2rem;
+}
+
+.thumb-btn.is-active {
+  border-color: var(--color-accent);
+}
+
+.thumb-btn img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.review-box h2 {
+  font-size: 1rem;
+  color: var(--color-accent);
+  margin-bottom: 0.6rem;
+}
+
+.review-card {
+  background-color: var(--color-surface-soft);
+  color: var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.review-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.review-score {
+  font-size: 1.1rem;
+}
+
+.review-score span {
+  color: #EAB308;
+  font-size: 1.35rem;
+}
+
+.review-score strong {
+  font-size: 1.45rem;
+}
+
+.review-meta {
+  font-size: 0.75rem;
+  color: var(--color-text-dark);
+  text-align: right;
+}
+
+.rating-bars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.45rem 1rem;
+  font-size: 0.78rem;
+}
+
+.rating-bars li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.rating-bars progress {
+  flex: 1;
+  height: 7px;
+  accent-color: #96B500;
+}
+
+/* Kolom 2: Info & Varian */
+.info-column h1 {
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  line-height: 1.25;
+  margin-bottom: 0.7rem;
+}
+
+.price-display {
+  font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+  font-weight: 800;
+  color: var(--color-accent);
+  margin-bottom: 1.5rem;
+}
+
+.variant-section h2 {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.variant-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.variant-btn {
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  background-color: var(--color-surface-soft);
+  color: var(--color-primary);
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.variant-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.variant-btn.is-active {
+  background-color: #827A94;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.desc-heading {
+  font-size: 0.95rem;
+  color: var(--color-accent);
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--color-accent);
+  display: inline-block;
+  margin-bottom: 0.85rem;
+}
+
+.spec-list {
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.desc-highlight {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.description-section p {
+  font-size: 0.88rem;
+  margin-bottom: 0.75rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Kolom 3: Kotak Pre Order */
+.verified-badge {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.9rem;
+}
+
+.order-card {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.order-card h2 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.selected-variant {
+  font-size: 0.86rem;
+  color: var(--color-secondary);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.15rem;
+}
+
+.qty-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  border: 1.5px solid #D8CEE8;
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.7rem;
+}
+
+.qty-control button {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  width: 22px;
+  height: 22px;
+}
+
+.qty-control output {
+  min-width: 18px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.stock-label {
+  font-size: 0.85rem;
+  color: var(--color-text-dark);
+}
+
+.subtotal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.92rem;
+  margin-bottom: 1.1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #EAE4F2;
+}
+
+.subtotal-row strong {
+  font-size: 1.1rem;
+}
+
+.preorder-btn {
+  display: block;
+  width: 100%;
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  font-weight: 800;
+  font-size: 0.92rem;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.9rem;
+  transition: opacity 0.2s ease;
+}
+
+.preorder-btn:hover {
+  opacity: 0.88;
+}
+
+.order-actions {
+  display: flex;
+  justify-content: space-around;
+  font-size: 0.84rem;
+}
+
+.order-actions button {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+#btn-wishlist {
+  color: var(--color-heart);
+}
+
+/* =========================================================
+   FOOTER HIJAU LIME
+   ========================================================= */
+.site-footer {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  padding: 2.5rem max(1.5rem, calc((100% - var(--container-max)) / 2));
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  max-width: 480px;
+}
+
+.footer-brand h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  font-style: italic;
+  margin-bottom: 0.25rem;
+}
+
+.footer-tagline {
+  font-weight: 700;
+  font-style: italic;
+  margin-bottom: 0.4rem;
+}
+
+.footer-desc {
+  font-size: 0.88rem;
+}
+
+.footer-download h3 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.footer-download p {
+  font-size: 0.84rem;
+  margin-bottom: 0.75rem;
+}
+
+.store-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.store-badge {
+  display: inline-block;
+  background-color: #141414;
+  color: var(--color-white);
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.78rem;
+}
+
+/* Ukuran ikon gambar agar sejajar rapi dengan teks */
+.icon-inline {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+.icon-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin: 0 0.25rem;
+}
+
+.icon-sep {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin: 0 0.25rem;
+}
+
+.cart-btn img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.review-score .icon-inline {
+  width: 20px;
+  height: 20px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+
+/* =========================================================
+   RESPONSIF (TABLET & HP)
+   ========================================================= */
+@media (max-width: 960px) {
+  .detail-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .order-column {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-form {
+    order: 3;
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order-column {
+    grid-column: span 1;
+  }
+
+  .rating-bars {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer {
+    flex-direction: column;
+  }
+}

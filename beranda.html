@@ -11,40 +11,34 @@
 </head>
 <body>
 
-  <!-- Header Utama & Bilah Pencarian -->
+  <!-- Header Utama & Sapaan -->
   <header class="site-header">
-    <nav class="top-bar" aria-label="Navigasi atas">
-      <a href="beranda.html" class="brand-logo" aria-label="Danusin! Beranda">Danusin!</a>
+    <nav class="top-bar">
+      <a href="beranda.html" class="brand-logo">Danusin!</a>
 
-      <form class="search-form" action="#" method="get" role="search">
+      <form class="search-form" action="#" method="get">
         <label for="search-input" class="sr-only">Cari Danusan</label>
         <input id="search-input" type="search" placeholder="Cari Danusan">
-        <button type="submit" aria-label="Cari">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/>
-            <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          </svg>
+        <button type="submit">
+          <img src="gambar/ikon-cari.png" alt="Cari">
         </button>
       </form>
 
       <ul class="top-actions">
         <li>
-          <a href="#" class="icon-btn icon-btn--accent" aria-label="Notifikasi">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
-              <path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-            </svg>
+          <a href="#" class="icon-btn icon-btn--accent">
+            <img src="gambar/ikon-notif.png" alt="Notifikasi">
           </a>
         </li>
         <li>
-          <a href="#" class="profile-link" aria-label="Profil pengguna">
-            <img src="img/avatar-user.png" alt="Foto profil Kelompok 1">
+          <a href="#" class="profile-link">
+            <img src="gambar/profil.png" alt="Foto profil Kelompok 1">
           </a>
         </li>
       </ul>
     </nav>
 
-    <section class="hero-greeting" aria-label="Sapaan pengguna">
+    <section class="hero-greeting">
       <h1>Selamat Pagi, Kelompok 1</h1>
       <p>Mau jajan apa hari ini?</p>
     </section>
@@ -54,49 +48,37 @@
   <main class="page-main">
 
     <!-- Menu Cepat -->
-    <section class="quick-menu-section" aria-label="Menu utama Danusin">
-      <nav aria-label="Navigasi fitur utama">
+    <section class="quick-menu-section">
+      <nav>
         <ul class="quick-menu-list">
           <li>
             <a href="lihat-produk.html" class="quick-menu-item">
-              <span class="quick-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M6 8h12l1 12H5L6 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-                  <path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/>
-                </svg>
+              <span class="quick-icon">
+                <img src="gambar/ikon-lihat-produk.png" alt="Ikon Lihat Produk">
               </span>
               <span class="quick-label">Lihat Produk</span>
             </a>
           </li>
           <li>
             <a href="pemesanan.html" class="quick-menu-item">
-              <span class="quick-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
-                  <path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                </svg>
+              <span class="quick-icon">
+                <img src="gambar/ikon-pemesanan.png" alt="Ikon Pemesanan">
               </span>
               <span class="quick-label">Pemesanan</span>
             </a>
           </li>
           <li>
             <a href="pembayaran.html" class="quick-menu-item">
-              <span class="quick-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
-                  <path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                </svg>
+              <span class="quick-icon">
+                <img src="gambar/ikon-pembayaran.png" alt="Ikon Pembayaran">
               </span>
               <span class="quick-label">Pembayaran</span>
             </a>
           </li>
           <li>
             <a href="verifikasi-panitia.html" class="quick-menu-item">
-              <span class="quick-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M12 3l7 3v5c0 4.8-3 8.8-7 10-4-1.2-7-5.2-7-10V6l7-3z" fill="currentColor"/>
-                  <path d="M9.2 12.2l1.8 1.8 3.8-3.8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
+              <span class="quick-icon">
+                <img src="gambar/ikon-verif-panitia.png" alt="Ikon Verifikasi Panitia">
               </span>
               <span class="quick-label">Verifikasi Panitia</span>
             </a>
@@ -105,53 +87,51 @@
       </nav>
     </section>
 
-    <!-- Daftar Postingan Pembaharuan -->
-    <section class="feed-section" aria-labelledby="feed-heading">
+    <!-- Feed Pembaharuan -->
+    <section class="feed-section">
       <header class="feed-section-header">
-        <h2 id="feed-heading">Pembaharuan</h2>
-        <button type="button" class="chat-fab" aria-label="Buka pesan">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1z" fill="currentColor"/>
-          </svg>
+        <h2>Pembaharuan</h2>
+        <button type="button" class="chat-fab">
+          <img src="gambar/ikon-chat.png" alt="Buka pesan">
         </button>
       </header>
 
       <!-- Postingan 1 -->
       <article class="post-card">
         <header class="post-header">
-          <img src="img/avatar-pkmpptik.png" alt="Logo akun pkmpptik_unj" class="post-avatar">
+          <img src="gambar/logopkmpptik.png" alt="Logo akun pkmpptik_unj" class="post-avatar">
           <p class="post-meta">
             <strong class="post-author">pkmpptik_unj</strong>
-            <span aria-hidden="true">&bull;</span>
+            &bull;
             <time datetime="2026-12-24T12:38">1 jam yang lalu</time>
           </p>
           <button type="button" class="follow-btn">Ikuti</button>
         </header>
 
         <figure class="post-media">
-          <img src="img/poster-saynana.jpg" alt="Poster Open PO Saynana keripik pisang dan singkong harga 15 ribu">
+          <img src="gambar/saynana-produk.png" alt="Poster Open PO Saynana keripik pisang dan singkong harga 15 ribu">
         </figure>
 
         <footer class="post-footer">
-          <ul class="post-actions" aria-label="Aksi postingan">
+          <ul class="post-actions">
             <li>
-              <button type="button" aria-label="Sukai postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-8.5C1.5 8 3.6 5 7 5c1.9 0 3.4 1 5 2.7C13.6 6 15.1 5 17 5c3.4 0 5.5 3 4 6.5-2 4.1-9 8.5-9 8.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-like.png" alt="Suka">
               </button>
             </li>
             <li>
-              <button type="button" aria-label="Komentari postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-komen.png" alt="Komentar">
               </button>
             </li>
             <li>
-              <button type="button" aria-label="Bagikan postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 8l-6 4 6 4M18 6a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM6 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM18 14a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-share.png" alt="Bagikan">
               </button>
             </li>
             <li class="action-save">
-              <button type="button" aria-label="Simpan postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-save.png" alt="Simpan">
               </button>
             </li>
           </ul>
@@ -165,39 +145,39 @@
       <!-- Postingan 2 -->
       <article class="post-card">
         <header class="post-header">
-          <img src="img/avatar-bempbusana.png" alt="Logo akun bempbusana" class="post-avatar">
+          <img src="gambar/logobempbusana.png" alt="Logo akun bempbusana" class="post-avatar">
           <p class="post-meta">
             <strong class="post-author">bempbusana</strong>
-            <span aria-hidden="true">&bull;</span>
+            &bull;
             <time datetime="2026-12-24T12:38">1 jam yang lalu</time>
           </p>
           <button type="button" class="follow-btn">Ikuti</button>
         </header>
 
         <figure class="post-media">
-          <img src="img/poster-pagelaran.jpg" alt="Poster Open Pre Order Danusan Pagelaran Whispers of Pasundan">
+          <img src="gambar/bempbusana-produk.png" alt="Poster Open Pre Order Danusan Pagelaran Whispers of Pasundan">
         </figure>
 
         <footer class="post-footer">
-          <ul class="post-actions" aria-label="Aksi postingan">
+          <ul class="post-actions">
             <li>
-              <button type="button" aria-label="Sukai postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-8.5C1.5 8 3.6 5 7 5c1.9 0 3.4 1 5 2.7C13.6 6 15.1 5 17 5c3.4 0 5.5 3 4 6.5-2 4.1-9 8.5-9 8.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-like.png" alt="Suka">
               </button>
             </li>
             <li>
-              <button type="button" aria-label="Komentari postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-komen.png" alt="Komentar">
               </button>
             </li>
             <li>
-              <button type="button" aria-label="Bagikan postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 8l-6 4 6 4M18 6a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM6 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM18 14a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-share.png" alt="Bagikan">
               </button>
             </li>
             <li class="action-save">
-              <button type="button" aria-label="Simpan postingan">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <button type="button">
+                <img src="gambar/ikon-save.png" alt="Simpan">
               </button>
             </li>
           </ul>
@@ -210,31 +190,24 @@
     </section>
   </main>
 
-  <!-- Navigasi Bawah Melayang (Selalu di Bawah Saat Scroll) -->
-  <nav class="floating-bottom-nav" aria-label="Navigasi bawah">
+  <!-- Navigasi Bawah Melayang -->
+  <nav class="floating-bottom-nav">
     <ul>
       <li>
-        <a href="beranda.html" class="bottom-nav-link is-active" aria-current="page">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9z" fill="currentColor"/>
-          </svg>
+        <a href="beranda.html" class="bottom-nav-link is-active">
+          <img src="gambar/ikon-beranda.png" alt="Beranda">
           <span>Beranda</span>
         </a>
       </li>
       <li>
         <a href="pemesanan.html" class="bottom-nav-link">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
-            <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
-          </svg>
+          <img src="gambar/ikon-pesanan-saya.png" alt="Pesanan Saya">
           <span>Pesanan Saya</span>
         </a>
       </li>
       <li>
         <a href="verifikasi-panitia.html" class="bottom-nav-link">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 9l2-5h12l2 5M5 9v10h14V9M9 19v-5h6v5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
-          </svg>
+          <img src="gambar/ikon-dashboard-penjual.png" alt="Dashboard Penjual">
           <span>Dashboard Penjual</span>
         </a>
       </li>
@@ -252,7 +225,7 @@
       </p>
     </section>
 
-    <section class="footer-download" aria-label="Unduh aplikasi">
+    <section class="footer-download">
       <h3>Download Our App</h3>
       <p>Belanja &amp; kelola danusan lebih praktis lewat aplikasi.</p>
       <ul class="store-badges">

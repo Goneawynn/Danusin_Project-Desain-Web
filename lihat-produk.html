@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lihat Produk — Danusin!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/lihat-produk.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="top-bar" aria-label="Navigasi atas">
+      <section class="header-left">
+        <a href="beranda.html" class="back-btn">
+          <img src="gambar/ikon-kembali.png" alt="Kembali" class="icon-inline"> Kembali
+        </a>
+        <a href="beranda.html" class="brand-logo">Danusin!</a>
+      </section>
+
+      <form class="search-form" action="#" method="get">
+        <label for="search-produk" class="sr-only">Cari Danusan</label>
+        <input id="search-produk" type="search" placeholder="Cari Danusan">
+        <button type="submit" aria-label="Cari">
+          <img src="gambar/ikon-cari.png" alt="Cari">
+        </button>
+      </form>
+    </nav>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="page-main">
+    <section class="catalog-intro">
+      <h1>Mau cari apa hari ini?</h1>
+    </section>
+
+    <!-- Filter Fakultas & Kategori -->
+    <section class="filter-bar" aria-label="Filter produk">
+      <label for="pilih-fakultas" class="sr-only">Pilih Fakultas</label>
+      <select id="pilih-fakultas" class="faculty-select">
+        <option value="teknik" selected>Fakultas Teknik</option>
+        <option value="feb">Fakultas Ekonomi dan Bisnis</option>
+        <option value="fbs">Fakultas Bahasa dan Seni</option>
+        <option value="fip">Fakultas Ilmu Pendidikan</option>
+        <option value="fmipa">Fakultas Matematika dan Ilmu Pengetahuan Alam</option>
+        <option value="fish">Fakultas Ilmu Sosial dan Hukum</option>
+        <option value="fikk">Fakultas Ilmu Keolahragaan dan Kesehatan</option>
+        <option value="fpsi">Fakultas Psikologi</option>
+      </select>
+
+      <nav class="category-nav" aria-label="Kategori produk">
+        <ul class="category-list">
+          <li><button type="button" class="category-btn is-active" data-kategori="makanan">Makanan</button></li>
+          <li><button type="button" class="category-btn" data-kategori="minuman">Minuman</button></li>
+          <li><button type="button" class="category-btn" data-kategori="aksesoris">Aksesoris</button></li>
+          <li><button type="button" class="category-btn" data-kategori="pakaian">Pakaian</button></li>
+          <li><button type="button" class="category-btn" data-kategori="preloved">Preloved</button></li>
+          <li><button type="button" class="category-btn" data-kategori="perawatan">Perawatan</button></li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- Daftar Produk -->
+    <section id="produk-grid" class="product-grid" aria-label="Daftar produk danusan">
+      <article class="product-card">
+        <figure class="product-image">
+          <img src="gambar/saynana-produk.png" alt="Saynana Keripik Pisang dan Singkong">
+        </figure>
+        <section class="product-info">
+          <h2 class="product-title">Saynana Keripik Pisang dan ...</h2>
+          <p class="product-price">Rp15.000</p>
+          <p class="product-rating">
+            <img src="gambar/ikon-bintang.png" alt="Rating" class="icon-inline"> 5.0
+            <img src="gambar/ikon-titik.png" alt="Pemisah" class="icon-dot"> 100+ terjual
+          </p>
+          <p class="product-seller">PKMP PTIK 2026</p>
+        </section>
+        <a href="detail-produk.html" class="cart-btn" aria-label="Lihat detail Saynana">
+          <img src="gambar/ikon-keranjang.png" alt="Keranjang">
+        </a>
+      </article>
+
+      <article class="product-card">
+        <figure class="product-image">
+          <img src="gambar/saynana-produk.png" alt="Saynana Keripik Pisang dan Singkong">
+        </figure>
+        <section class="product-info">
+          <h2 class="product-title">Saynana Keripik Pisang dan ...</h2>
+          <p class="product-price">Rp15.000</p>
+          <p class="product-rating">
+            <img src="gambar/ikon-bintang.png" alt="Rating" class="icon-inline"> 5.0
+            <img src="gambar/ikon-titik.png" alt="Pemisah" class="icon-dot"> 100+ terjual
+          </p>
+          <p class="product-seller">PKMP PTIK 2026</p>
+        </section>
+        <a href="detail-produk.html" class="cart-btn" aria-label="Lihat detail Saynana">
+          <img src="gambar/ikon-keranjang.png" alt="Keranjang">
+        </a>
+      </article>
+
+      <article class="product-card">
+        <figure class="product-image">
+          <img src="gambar/saynana-produk.png" alt="Saynana Keripik Pisang dan Singkong">
+        </figure>
+        <section class="product-info">
+          <h2 class="product-title">Saynana Keripik Pisang dan ...</h2>
+          <p class="product-price">Rp15.000</p>
+          <p class="product-rating">
+            <img src="gambar/ikon-bintang.png" alt="Rating" class="icon-inline"> 5.0
+            <img src="gambar/ikon-titik.png" alt="Pemisah" class="icon-dot"> 100+ terjual
+          </p>
+          <p class="product-seller">PKMP PTIK 2026</p>
+        </section>
+        <a href="detail-produk.html" class="cart-btn" aria-label="Lihat detail Saynana">
+          <img src="gambar/ikon-keranjang.png" alt="Keranjang">
+        </a>
+      </article>
+
+      <article class="product-card">
+        <figure class="product-image">
+          <img src="gambar/saynana-produk.png" alt="Saynana Keripik Pisang dan Singkong">
+        </figure>
+        <section class="product-info">
+          <h2 class="product-title">Saynana Keripik Pisang dan ...</h2>
+          <p class="product-price">Rp15.000</p>
+          <p class="product-rating">
+            <img src="gambar/ikon-bintang.png" alt="Rating" class="icon-inline"> 5.0
+            <img src="gambar/ikon-titik.png" alt="Pemisah" class="icon-dot"> 100+ terjual
+          </p>
+          <p class="product-seller">PKMP PTIK 2026</p>
+        </section>
+        <a href="detail-produk.html" class="cart-btn" aria-label="Lihat detail Saynana">
+          <img src="gambar/ikon-keranjang.png" alt="Keranjang">
+        </a>
+      </article>
+
+      <article class="product-card">
+        <figure class="product-image">
+          <img src="gambar/saynana-produk.png" alt="Saynana Keripik Pisang dan Singkong">
+        </figure>
+        <section class="product-info">
+          <h2 class="product-title">Saynana Keripik Pisang dan ...</h2>
+          <p class="product-price">Rp15.000</p>
+          <p class="product-rating">
+            <img src="gambar/ikon-bintang.png" alt="Rating" class="icon-inline"> 5.0
+            <img src="gambar/ikon-titik.png" alt="Pemisah" class="icon-dot"> 100+ terjual
+          </p>
+          <p class="product-seller">PKMP PTIK 2026</p>
+        </section>
+        <a href="detail-produk.html" class="cart-btn" aria-label="Lihat detail Saynana">
+          <img src="gambar/ikon-keranjang.png" alt="Keranjang">
+        </a>
+      </article>
+
+      <article class="product-card">
+        <figure class="product-image">
+          <img src="gambar/saynana-produk.png" alt="Saynana Keripik Pisang dan Singkong">
+        </figure>
+        <section class="product-info">
+          <h2 class="product-title">Saynana Keripik Pisang dan ...</h2>
+          <p class="product-price">Rp15.000</p>
+          <p class="product-rating">
+            <img src="gambar/ikon-bintang.png" alt="Rating" class="icon-inline"> 5.0
+            <img src="gambar/ikon-titik.png" alt="Pemisah" class="icon-dot"> 100+ terjual
+          </p>
+          <p class="product-seller">PKMP PTIK 2026</p>
+        </section>
+        <a href="detail-produk.html" class="cart-btn" aria-label="Lihat detail Saynana">
+          <img src="gambar/ikon-keranjang.png" alt="Keranjang">
+        </a>
+      </article>
+    </section>
+
+    <!-- Tampilan Kosong -->
+    <section id="produk-kosong" class="empty-state" hidden>
+      <h2>Produk belum tersedia</h2>
+      <p id="pesan-kosong">Produk untuk pilihan ini masih kosong. Silakan pilih Fakultas Teknik dan kategori Makanan untuk melihat contoh produk.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <section class="footer-brand">
+      <h2>Danusin!</h2>
+      <p class="footer-tagline">Danusan Lebih Mudah, Dukung Kegiatan Mahasiswa!</p>
+      <p class="footer-desc">
+        Platform danusan mahasiswa untuk menemukan jajanan favorit sekaligus mendukung
+        kegiatan dan kreativitas mahasiswa di kampus.
+      </p>
+    </section>
+
+    <section class="footer-download">
+      <h3>Download Our App</h3>
+      <p>Shop on the go with our mobile app</p>
+      <ul class="store-badges">
+        <li><a href="#" class="store-badge">Download on the <strong>App Store</strong></a></li>
+        <li><a href="#" class="store-badge">Download from <strong>Google Play</strong></a></li>
+      </ul>
+    </section>
+  </footer>
+
+  <script>
+    const facultySelect = document.getElementById('pilih-fakultas');
+    const categoryButtons = document.querySelectorAll('.category-btn');
+    const productGrid = document.getElementById('produk-grid');
+    const emptyState = document.getElementById('produk-kosong');
+    const emptyMessage = document.getElementById('pesan-kosong');
+
+    let selectedCategory = 'makanan';
+
+    function updateProductView() {
+      const selectedFaculty = facultySelect.value;
+      const facultyName = facultySelect.options[facultySelect.selectedIndex].text;
+
+      if (selectedFaculty === 'teknik' && selectedCategory === 'makanan') {
+        productGrid.hidden = false;
+        productGrid.style.display = 'grid';
+        emptyState.hidden = true;
+        emptyState.style.display = 'none';
+      } else {
+        productGrid.hidden = true;
+        productGrid.style.display = 'none';
+        emptyState.hidden = false;
+        emptyState.style.display = 'block';
+        emptyMessage.textContent =
+          'Produk ' + selectedCategory + ' belum tersedia untuk ' + facultyName + '.';
+      }
+    }
+
+    facultySelect.addEventListener('change', updateProductView);
+
+    categoryButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        categoryButtons.forEach(function (item) {
+          item.classList.remove('is-active');
+        });
+        btn.classList.add('is-active');
+        selectedCategory = btn.getAttribute('data-kategori');
+        updateProductView();
+      });
+    });
+
+    updateProductView();
+  </script>
+</body>
+</html>

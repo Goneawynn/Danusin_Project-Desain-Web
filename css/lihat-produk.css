@@ -1,0 +1,454 @@
+/* =========================================================
+   VARIABEL GLOBAL (:root)
+   ========================================================= */
+:root {
+  --color-primary: #6440A2;
+  --color-secondary: #AA76CB;
+  --color-accent: #D5FF00;
+  --color-surface-soft: #F4FFCB;
+  --color-white: #FFFFFF;
+  --color-text-dark: #2C1E4A;
+  --color-muted: #766991;
+
+  --font-main: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 6px 18px rgba(44, 30, 74, 0.16);
+  --container-max: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+.site-header {
+  max-width: var(--container-max);
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 1rem;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--color-surface-soft);
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-pill);
+  transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+  transform: translateX(-2px);
+}
+
+.brand-logo {
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 800;
+  font-style: italic;
+  color: var(--color-accent);
+  letter-spacing: -0.02em;
+}
+
+.search-form {
+  flex: 1 1 280px;
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-surface-soft);
+  border-radius: var(--radius-pill);
+  padding: 0.45rem 0.7rem 0.45rem 1.1rem;
+}
+
+.search-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-primary);
+}
+
+.search-form input::placeholder {
+  color: var(--color-muted);
+}
+
+.search-form button img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* =========================================================
+   KONTEN & FILTER
+   ========================================================= */
+.page-main {
+  max-width: var(--container-max);
+  width: 100%;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 3.5rem;
+  flex: 1;
+}
+
+.catalog-intro h1 {
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+  font-style: italic;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.25rem;
+}
+
+.faculty-select {
+  appearance: none;
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--color-accent);
+  border: 1.5px solid var(--color-secondary);
+  border-radius: var(--radius-pill);
+  padding: 0.5rem 2.2rem 0.5rem 1.15rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.faculty-select option {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.category-nav {
+  flex: 1;
+  overflow-x: auto;
+}
+
+.category-list {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  white-space: nowrap;
+}
+
+.category-btn {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-white);
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.category-btn:hover,
+.category-btn.is-active {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+/* =========================================================
+   GRID PRODUK
+   ========================================================= */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.product-card {
+  position: relative;
+  background-color: var(--color-surface-soft);
+  color: var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 0.9rem;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-image {
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #EDE6F7;
+  aspect-ratio: 1 / 1;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info {
+  padding-right: 3rem;
+}
+
+.product-title {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  margin-bottom: 0.2rem;
+}
+
+.product-price {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.product-rating {
+  font-size: 0.76rem;
+  color: var(--color-muted);
+  margin-top: 0.15rem;
+}
+
+.product-seller {
+  font-size: 0.72rem;
+  color: var(--color-secondary);
+  font-weight: 600;
+  margin-top: 0.1rem;
+}
+
+.cart-btn {
+  position: absolute;
+  right: 0.95rem;
+  bottom: 0.95rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(170, 118, 203, 0.28);
+  color: var(--color-primary);
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cart-btn:hover {
+  background-color: var(--color-accent);
+  transform: scale(1.06);
+}
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+.empty-state {
+  background-color: rgba(255, 255, 255, 0.12);
+  /* border: 1.5px solid var(--color-accent); */
+  border-radius: var(--radius-md);
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.empty-state h2 {
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+}
+
+/* =========================================================
+   FOOTER HIJAU LIME
+   ========================================================= */
+.site-footer {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  padding: 2.5rem max(1.5rem, calc((100% - var(--container-max)) / 2));
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  max-width: 480px;
+}
+
+.footer-brand h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  font-style: italic;
+  margin-bottom: 0.25rem;
+}
+
+.footer-tagline {
+  font-weight: 700;
+  font-style: italic;
+  margin-bottom: 0.4rem;
+}
+
+.footer-desc {
+  font-size: 0.88rem;
+}
+
+.footer-download h3 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.footer-download p {
+  font-size: 0.84rem;
+  margin-bottom: 0.75rem;
+}
+
+.store-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.store-badge {
+  display: inline-block;
+  background-color: #141414;
+  color: var(--color-white);
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.78rem;
+}
+
+/* Ukuran ikon gambar agar sejajar rapi dengan teks */
+.icon-inline {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+.icon-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin: 0 0.25rem;
+}
+
+.icon-sep {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin: 0 0.25rem;
+}
+
+.cart-btn img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.review-score .icon-inline {
+  width: 20px;
+  height: 20px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* =========================================================
+   RESPONSIF (TABLET & HP)
+   ========================================================= */
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .search-form {
+    order: 3;
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer {
+    flex-direction: column;
+  }
+}

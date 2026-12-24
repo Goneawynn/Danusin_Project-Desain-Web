@@ -24,9 +24,6 @@
   --wide-max: 1120px;
 }
 
-/* =========================================================
-   RESET & DASAR
-   ========================================================= */
 *,
 *::before,
 *::after {
@@ -80,17 +77,31 @@ button {
 }
 
 /* =========================================================
-   HEADER & HERO MELENGKUNG
+   HEADER DENGAN LENGKUNGAN LATAR MENGARAH KE BAWAH
    ========================================================= */
 .site-header {
+  position: relative;
   background: linear-gradient(180deg, var(--color-primary) 0%, var(--color-secondary) 100%);
   color: var(--color-white);
-  padding: 1rem 1.25rem 4.25rem;
-  border-bottom-left-radius: 50% 42px;
-  border-bottom-right-radius: 50% 42px;
+  padding: 1rem 1.25rem 5rem;
+  overflow: hidden;
+}
+
+/* Lengkung putih/terang di bagian bawah header yang mengarah ke bawah */
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: -48px;
+  height: 92px;
+  background-color: var(--color-surface-lime);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
 
 .top-bar {
+  position: relative;
+  z-index: 1;
   max-width: var(--wide-max);
   margin: 0 auto;
   display: flex;
@@ -138,13 +149,13 @@ button {
   height: 34px;
   display: grid;
   place-items: center;
-  color: var(--color-primary);
   border-radius: 50%;
 }
 
-.search-form button svg {
+.search-form button img {
   width: 18px;
   height: 18px;
+  object-fit: contain;
 }
 
 .top-actions {
@@ -163,12 +174,12 @@ button {
 
 .icon-btn--accent {
   background-color: var(--color-accent);
-  color: var(--color-primary);
 }
 
-.icon-btn svg {
+.icon-btn img {
   width: 20px;
   height: 20px;
+  object-fit: contain;
 }
 
 .profile-link img {
@@ -181,8 +192,10 @@ button {
 }
 
 .hero-greeting {
+  position: relative;
+  z-index: 1;
   text-align: center;
-  margin-top: 2.25rem;
+  margin-top: 2rem;
 }
 
 .hero-greeting h1 {
@@ -201,6 +214,8 @@ button {
    MENU CEPAT (IKON BULAT)
    ========================================================= */
 .page-main {
+  position: relative;
+  z-index: 2;
   max-width: var(--container-max);
   margin: 0 auto;
   padding: 0 1.25rem 3rem;
@@ -236,15 +251,15 @@ button {
   height: 68px;
   border-radius: 50%;
   background-color: var(--color-white);
-  color: var(--color-primary);
   display: grid;
   place-items: center;
   box-shadow: var(--shadow-soft);
 }
 
-.quick-icon svg {
+.quick-icon img {
   width: 30px;
   height: 30px;
+  object-fit: contain;
 }
 
 .quick-label {
@@ -274,15 +289,15 @@ button {
   height: 42px;
   border-radius: 50%;
   background-color: var(--color-accent);
-  color: var(--color-primary);
   display: grid;
   place-items: center;
   box-shadow: var(--shadow-soft);
 }
 
-.chat-fab svg {
+.chat-fab img {
   width: 22px;
   height: 22px;
+  object-fit: contain;
 }
 
 .post-card {
@@ -357,12 +372,12 @@ button {
   height: 28px;
   display: grid;
   place-items: center;
-  color: var(--color-primary);
 }
 
-.post-actions svg {
+.post-actions img {
   width: 22px;
   height: 22px;
+  object-fit: contain;
 }
 
 .post-actions .action-save {
@@ -384,7 +399,7 @@ button {
 }
 
 /* =========================================================
-   FLOATING BOTTOM NAVIGATION (MENEMPEL DI BAWAH)
+   FLOATING BOTTOM NAVIGATION
    ========================================================= */
 .floating-bottom-nav {
   position: fixed;
@@ -421,9 +436,10 @@ button {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.bottom-nav-link svg {
+.bottom-nav-link img {
   width: 20px;
   height: 20px;
+  object-fit: contain;
 }
 
 .bottom-nav-link.is-active,
@@ -500,7 +516,7 @@ button {
    ========================================================= */
 @media (max-width: 768px) {
   .site-header {
-    padding: 0.9rem 1rem 3.75rem;
+    padding: 0.9rem 1rem 4.5rem;
   }
 
   .quick-menu-list {
@@ -529,7 +545,7 @@ button {
     height: 52px;
   }
 
-  .quick-icon svg {
+  .quick-icon img {
     width: 24px;
     height: 24px;
   }

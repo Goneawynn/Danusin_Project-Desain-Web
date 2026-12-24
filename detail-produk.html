@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Produk Saynana — Danusin!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/detail-produk.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="top-bar" aria-label="Navigasi atas">
+      <section class="header-left">
+        <a href="lihat-produk.html" class="back-btn">
+          <img src="gambar/ikon-kembali.png" alt="Kembali" class="icon-inline"> Kembali
+        </a>
+        <a href="beranda.html" class="brand-logo">Danusin!</a>
+      </section>
+
+      <form class="search-form" action="#" method="get">
+        <label for="search-detail" class="sr-only">Cari Danusan</label>
+        <input id="search-detail" type="search" placeholder="Cari Danusan">
+        <button type="submit" aria-label="Cari">
+          <img src="gambar/ikon-cari.png" alt="Cari">
+        </button>
+      </form>
+    </nav>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="page-main">
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Lokasi halaman">
+      <a href="beranda.html">Home</a>
+      <img src="gambar/ikon-panah-kanan.png" alt="ke" class="icon-sep">
+      <a href="lihat-produk.html">Fakultas Teknik</a>
+      <img src="gambar/ikon-panah-kanan.png" alt="ke" class="icon-sep">
+      <a href="lihat-produk.html">Makanan</a>
+      <img src="gambar/ikon-panah-kanan.png" alt="ke" class="icon-sep">
+      <span>Saynana</span>
+    </nav>
+
+    <section class="detail-layout">
+
+      <!-- Kolom 1: Foto Produk & Ulasan -->
+      <section class="media-column">
+        <figure class="main-image-box">
+          <img id="foto-utama" src="gambar/saynana-produk.png" alt="Keripik Pisang dan Keripik Singkong Saynana">
+        </figure>
+
+        <ul class="thumb-list" aria-label="Galeri foto produk">
+          <li>
+            <button type="button" class="thumb-btn is-active" data-src="gambar/saynana-produk.png">
+              <img src="gambar/saynana-produk.png" alt="Varian Singkong Saynana">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="thumb-btn" data-src="gambar/saynana-produk.png">
+              <img src="gambar/saynana-produk.png" alt="Varian Green Tea Saynana">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="thumb-btn" data-src="gambar/saynana-produk.png">
+              <img src="gambar/saynana-produk.png" alt="Varian Chocolate Saynana">
+            </button>
+          </li>
+        </ul>
+
+        <section class="review-box">
+          <h2>Ulasan Produk</h2>
+          <article class="review-card">
+            <header class="review-summary">
+              <p class="review-score">
+                <img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-inline">
+                <strong>5.0</strong> / 5.0
+              </p>
+              <p class="review-meta">
+                <strong>100% pembeli merasa puas</strong><br>
+                75 rating
+                <img src="gambar/ikon-titik.png" alt="Pemisah" class="icon-dot">
+                60 ulasan
+              </p>
+            </header>
+
+            <ul class="rating-bars">
+              <li>
+                <span><img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-inline"> 5</span>
+                <progress value="75" max="75"></progress><span>(75)</span>
+              </li>
+              <li>
+                <span><img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-inline"> 4</span>
+                <progress value="0" max="75"></progress><span>(0)</span>
+              </li>
+              <li>
+                <span><img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-inline"> 3</span>
+                <progress value="0" max="75"></progress><span>(0)</span>
+              </li>
+              <li>
+                <span><img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-inline"> 2</span>
+                <progress value="0" max="75"></progress><span>(0)</span>
+              </li>
+              <li>
+                <span><img src="gambar/ikon-bintang.png" alt="Bintang" class="icon-inline"> 1</span>
+                <progress value="0" max="75"></progress><span>(0)</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </section>
+
+      <!-- Kolom 2: Info, Varian, & Deskripsi -->
+      <article class="info-column">
+        <h1>Keripik Pisang dan Keripik Singkong Saynana</h1>
+        <p class="price-display">Rp. 15.000</p>
+
+        <section class="variant-section">
+          <h2>Pilih Jenis:</h2>
+          <ul class="variant-list">
+            <li><button type="button" class="variant-btn is-active" data-varian="Original">Original</button></li>
+            <li><button type="button" class="variant-btn" data-varian="Chocolate">Chocolate</button></li>
+            <li><button type="button" class="variant-btn" data-varian="Melted Chocolate">Melted Chocolate</button></li>
+            <li><button type="button" class="variant-btn" data-varian="Seblak">Seblak</button></li>
+          </ul>
+        </section>
+
+        <section class="description-section">
+          <h2 class="desc-heading">Detail Produk</h2>
+          <ul class="spec-list">
+            <li><strong>Kondisi:</strong> Baru</li>
+            <li><strong>Berat Satuan:</strong> 200 g</li>
+            <li><strong>Min. Beli:</strong> 1 Buah</li>
+            <li><strong>Kategori:</strong> Makanan</li>
+          </ul>
+
+          <p class="desc-highlight">
+            Pilihan Rasa yang Menyenangkan
+          </p>
+          <p>
+            Keripik Singkong: Nikmati rasa BBQ, SEBLAK, BALADO, dan COKLAT.
+            Keripik Pisang: Pilih dari Strawberry, Coklat, Milk, atau Green Tea.
+          </p>
+          <p>
+            Barang ready terussss... Jangan lewatkan kesempatan untuk mencoba
+            varian rasa yang tersedia. Langsung cekout saja!
+          </p>
+        </section>
+      </article>
+
+      <!-- Kolom 3: Kotak Pre Order -->
+      <aside class="order-column">
+        <p class="verified-badge">Terverifikasi Proker PKMP PTIK 2026</p>
+
+        <section class="order-card">
+          <h2>Atur Jumlah</h2>
+          <p id="varian-terpilih" class="selected-variant">Original</p>
+
+          <section class="qty-row">
+            <section class="qty-control" aria-label="Pengatur jumlah">
+              <button type="button" id="btn-kurang" aria-label="Kurangi jumlah">
+                <img src="gambar/ikon-kurang.png" alt="Kurangi" class="icon-inline">
+              </button>
+              <output id="nilai-jumlah">1</output>
+              <button type="button" id="btn-tambah" aria-label="Tambah jumlah">
+                <img src="gambar/ikon-tambah.png" alt="Tambah" class="icon-inline">
+              </button>
+            </section>
+            <p class="stock-label">Stok: <strong>10</strong></p>
+          </section>
+
+          <section class="subtotal-row">
+            <span>Subtotal</span>
+            <strong id="nilai-subtotal">Rp15.000</strong>
+          </section>
+
+          <a href="pemesanan.html" class="preorder-btn">PRE ORDER</a>
+
+          <ul class="order-actions">
+            <li>
+              <button type="button" id="btn-wishlist">
+                <img src="gambar/ikon-wishlist.png" alt="Wishlist" class="icon-inline"> Wishlist
+              </button>
+            </li>
+            <li>
+              <button type="button" id="btn-share">
+                <img src="gambar/ikon-share.png" alt="Share" class="icon-inline"> Share
+              </button>
+            </li>
+          </ul>
+        </section>
+      </aside>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <section class="footer-brand">
+      <h2>Danusin!</h2>
+      <p class="footer-tagline">Danusan Lebih Mudah, Dukung Kegiatan Mahasiswa!</p>
+      <p class="footer-desc">
+        Platform danusan mahasiswa untuk menemukan jajanan favorit sekaligus mendukung
+        kegiatan dan kreativitas mahasiswa di kampus.
+      </p>
+    </section>
+
+    <section class="footer-download">
+      <h3>Download Our App</h3>
+      <p>Shop on the go with our mobile app</p>
+      <ul class="store-badges">
+        <li><a href="#" class="store-badge">Download on the <strong>App Store</strong></a></li>
+        <li><a href="#" class="store-badge">Download from <strong>Google Play</strong></a></li>
+      </ul>
+    </section>
+  </footer>
+
+  <script>
+    const HARGA_SATUAN = 15000;
+    const STOK_MAKS = 10;
+
+    const variantButtons = document.querySelectorAll('.variant-btn');
+    const selectedVariantText = document.getElementById('varian-terpilih');
+    const thumbButtons = document.querySelectorAll('.thumb-btn');
+    const mainImage = document.getElementById('foto-utama');
+
+    const btnKurang = document.getElementById('btn-kurang');
+    const btnTambah = document.getElementById('btn-tambah');
+    const qtyOutput = document.getElementById('nilai-jumlah');
+    const subtotalOutput = document.getElementById('nilai-subtotal');
+
+    let jumlah = 1;
+
+    function formatRupiah(angka) {
+      return 'Rp' + angka.toLocaleString('id-ID');
+    }
+
+    function updateSubtotal() {
+      qtyOutput.textContent = jumlah;
+      subtotalOutput.textContent = formatRupiah(jumlah * HARGA_SATUAN);
+    }
+
+    variantButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        variantButtons.forEach(function (item) {
+          item.classList.remove('is-active');
+        });
+        btn.classList.add('is-active');
+        selectedVariantText.textContent = btn.getAttribute('data-varian');
+      });
+    });
+
+    thumbButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        thumbButtons.forEach(function (item) {
+          item.classList.remove('is-active');
+        });
+        btn.classList.add('is-active');
+        mainImage.src = btn.getAttribute('data-src');
+      });
+    });
+
+    btnKurang.addEventListener('click', function () {
+      if (jumlah > 1) {
+        jumlah -= 1;
+        updateSubtotal();
+      }
+    });
+
+    btnTambah.addEventListener('click', function () {
+      if (jumlah < STOK_MAKS) {
+        jumlah += 1;
+        updateSubtotal();
+      }
+    });
+  </script>
+</body>
+</html>
