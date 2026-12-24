@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikasi Panitia - Danus.In</title>
+
+    <link rel="stylesheet" href="css/verifikasi.css">
+</head>
+<body>
+
+    <section class="layout-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <header class="brand-logo">
+                Danusin!
+            </header>
+
+            <nav class="sidebar-menu" aria-label="Menu utama">
+                <a href="verifikasi-panitia.html" class="menu-item active">
+                    Verifikasi Panitia
+                </a>
+            </nav>
+        </aside>
+
+        <!-- KONTEN UTAMA -->
+        <main class="main-content">
+
+            <a href="dashboard-penjual.html" class="btn-kembali">
+                <span class="icon-panah">←</span> Kembali
+            </a>
+
+            <!-- HEADER HALAMAN -->
+            <header class="page-header">
+                <h1>Verifikasi Panitia</h1>
+
+                <section class="status-info">
+                    <span class="badge-shield">🛡</span>
+                    <strong>Status Verifikasi</strong>
+                </section>
+
+                <p class="status-text">Belum Terverifikasi</p>
+                <p class="subtitle">Lengkapi data kepanitiaanmu!</p>
+            </header>
+
+            <!-- LANGKAH 1 -->
+            <section class="step-card">
+                <header class="step-header">
+                    <span class="step-number">1.</span>
+
+                    <section>
+                        <h2>Daftar sebagai Penjual</h2>
+                        <p>Lengkapi informasi dasar toko dan data diri</p>
+                    </section>
+                </header>
+            </section>
+
+            <!-- LANGKAH 2 -->
+            <section class="step-card">
+
+                <header class="step-header">
+                    <span class="step-number">2.</span>
+
+                    <section>
+                        <h2>Unggah Dokumen Kegiatan</h2>
+                        <p>Unggah dokumen yang diperlukan sesuai ketentuan panitia</p>
+                    </section>
+                </header>
+
+                <form class="upload-grid">
+
+                    <section class="upload-group">
+                        <label for="ktm">KTM Identitas mahasiswa</label>
+
+                        <label class="upload-box" for="ktm">
+                            <input
+                                type="file"
+                                id="ktm"
+                                name="ktm"
+                                accept=".jpg,.jpeg,.png,.pdf"
+                                hidden
+                            >
+
+                            <span class="upload-icon">⇪</span>
+                            <span class="upload-title">Klik untuk unggah</span>
+                            <span class="upload-hint">JPG, PNG, PDF</span>
+                            <span class="upload-hint">Maks 2MB</span>
+                        </label>
+                    </section>
+
+                    <section class="upload-group">
+                        <label for="surat">Surat izin proposal/kegiatan</label>
+
+                        <label class="upload-box" for="surat">
+                            <input
+                                type="file"
+                                id="surat"
+                                name="surat"
+                                accept=".jpg,.jpeg,.png,.pdf"
+                                hidden
+                            >
+
+                            <span class="upload-icon">⇪</span>
+                            <span class="upload-title">Klik untuk unggah</span>
+                            <span class="upload-hint">JPG, PNG, PDF</span>
+                            <span class="upload-hint">Maks 2MB</span>
+                        </label>
+                    </section>
+
+                    <section class="upload-group">
+                        <label for="tambahan">Dokumen tambahan (opsional)</label>
+
+                        <label class="upload-box" for="tambahan">
+                            <input
+                                type="file"
+                                id="tambahan"
+                                name="tambahan"
+                                accept=".jpg,.jpeg,.png,.pdf"
+                                hidden
+                            >
+
+                            <span class="upload-icon">⇪</span>
+                            <span class="upload-title">Klik untuk unggah</span>
+                            <span class="upload-hint">JPG, PNG, PDF</span>
+                            <span class="upload-hint">Maks 2MB</span>
+                        </label>
+                    </section>
+
+                </form>
+            </section>
+
+            <!-- LANGKAH 3 -->
+            <section class="step-card">
+
+                <header class="step-header">
+                    <span class="step-number">3.</span>
+
+                    <section>
+                        <h2>Status Verifikasi</h2>
+                        <p>Pantau status verifikasi dokumen yang kamu unggah</p>
+                    </section>
+                </header>
+
+                <section class="stepper" aria-label="Tahapan verifikasi">
+
+                    <section class="step-point active">
+                        <span class="dot"></span>
+                        <span>Menunggu<br>Verifikasi</span>
+                    </section>
+
+                    <span class="step-line"></span>
+
+                    <section class="step-point">
+                        <span class="dot"></span>
+                        <span>Dalam<br>Verifikasi</span>
+                    </section>
+
+                    <span class="step-line"></span>
+
+                    <section class="step-point">
+                        <span class="dot"></span>
+                        <span>Terverifikasi</span>
+                    </section>
+
+                    <span class="step-line"></span>
+
+                    <section class="step-point">
+                        <span class="dot"></span>
+                        <span>Ditolak</span>
+                    </section>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </section>
+
+</body>
+</html>
