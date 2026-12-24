@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organisasi / Prodi - Danusin!</title>
+    <link rel="stylesheet" href="css/profil.css">
+</head>
+
+<body>
+
+<main>
+    <aside class="sidebar">
+        <h2>Profil Pengguna</h2>
+
+        <figure class="profile">
+            <img src="profil.png" alt="Foto Profil Pengguna">
+            <figcaption>
+                <h3>Kelompok 1</h3>
+                <p>Mahasiswa UNJ</p>
+            </figcaption>
+        </figure>
+
+        <nav aria-label="Navigasi Profil">
+            <ul>
+                <li>
+                    <a href="informasi-akun.html">
+                        Informasi Akun
+                    </a>
+                </li>
+                <li>
+                    <a href="organisasi.html"
+                       class="active" aria-current="page">
+                        Organisasi / Prodi
+                    </a>
+                </li>
+                <li>
+                    <a href="pengaturan.html">
+                        Pengaturan Akun
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <section class="content">
+        <header class="content-header">
+            <h1>Danusin!</h1>
+            <h2>Organisasi / Prodi</h2>
+        </header>
+
+        <form>
+            <fieldset class="form-grid">
+                <legend>Informasi Pendidikan</legend>
+
+                <p class="field">
+                    <label for="fakultas">Fakultas</label>
+                    <input type="text" id="fakultas"
+                           value="Fakultas Teknik">
+                </p>
+
+                <p class="field">
+                    <label for="organisasi">Organisasi/UKM</label>
+                    <input type="text" id="organisasi"
+                           value="BEM Prodi">
+                </p>
+
+                <p class="field">
+                    <label for="prodi">Program Studi</label>
+                    <input type="text" id="prodi"
+                           value="PTIK">
+                </p>
+
+                <p class="field">
+                    <label for="ukm">Organisasi/UKM</label>
+                    <input type="text" id="ukm"
+                           value="UKM Badminton UNJ">
+                </p>
+
+                <p class="field">
+                    <label for="angkatan">Angkatan</label>
+                    <input type="number" id="angkatan"
+                           value="2025">
+                </p>
+
+                <p class="field">
+                    <label for="organisasi-lain">Organisasi/UKM</label>
+                    <input type="text" id="organisasi-lain"
+                           placeholder="-">
+                </p>
+            </fieldset>
+
+            <button type="button" class="btn-add">
+                + Tambah Organisasi
+            </button>
+
+            <footer class="form-footer">
+                <button type="reset" class="btn-cancel">
+                    Batal
+                </button>
+                <button type="submit" class="btn-save">
+                    Simpan Perubahan
+                </button>
+            </footer>
+        </form>
+    </section>
+</main>
+
+</body>
+</html>

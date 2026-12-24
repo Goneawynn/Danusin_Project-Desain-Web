@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaturan Akun - Danusin!</title>
+    <link rel="stylesheet" href="css/profil.css">
+</head>
+
+<body>
+
+<main>
+    <aside class="sidebar">
+        <h2>Profil Pengguna</h2>
+
+        <figure class="profile">
+            <img src="profil.png" alt="Foto Profil Pengguna">
+            <figcaption>
+                <h3>Kelompok 1</h3>
+                <p>Mahasiswa UNJ</p>
+            </figcaption>
+        </figure>
+
+        <nav aria-label="Navigasi Profil">
+            <ul>
+                <li>
+                    <a href="informasi-akun.html">
+                        Informasi Akun
+                    </a>
+                </li>
+                <li>
+                    <a href="organisasi.html">
+                        Organisasi / Prodi
+                    </a>
+                </li>
+                <li>
+                    <a href="pengaturan.html"
+                       class="active" aria-current="page">
+                        Pengaturan Akun
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <section class="content">
+        <header class="content-header">
+            <h1>Danusin!</h1>
+            <h2>Pengaturan Akun</h2>
+        </header>
+
+        <form>
+            <fieldset class="password-section">
+                <legend>Ubah Kata Sandi</legend>
+
+                <p class="field">
+                    <label for="password-lama">
+                        Kata Sandi Saat Ini
+                    </label>
+                    <input type="password" id="password-lama"
+                           placeholder="********">
+                </p>
+
+                <p class="field">
+                    <label for="password-baru">
+                        Kata Sandi Baru
+                    </label>
+                    <input type="password" id="password-baru"
+                           placeholder="********">
+                </p>
+
+                <p class="field">
+                    <label for="konfirmasi">
+                        Konfirmasi Kata Sandi Baru
+                    </label>
+                    <input type="password" id="konfirmasi"
+                           placeholder="********">
+                </p>
+            </fieldset>
+
+            <fieldset class="security-section">
+                <legend>Preferensi &amp; Keamanan</legend>
+
+                <label class="toggle-field" for="privasi">
+                    <span>
+                        <strong>Privasi Akun</strong>
+                        <small>Pengaturan privasi akun pengguna.</small>
+                    </span>
+                    <input type="checkbox" id="privasi">
+                </label>
+
+                <label class="toggle-field" for="notifikasi">
+                    <span>
+                        <strong>Notifikasi Email</strong>
+                        <small>Dapatkan notifikasi melalui email.</small>
+                    </span>
+                    <input type="checkbox" id="notifikasi" checked>
+                </label>
+            </fieldset>
+
+            <section class="delete-section">
+                <h3>Hapus Akun</h3>
+                <p>Hapus akun secara permanen dari sistem.</p>
+                <button type="button" class="btn-delete">
+                    Hapus Akun
+                </button>
+            </section>
+
+            <footer class="form-footer">
+                <button type="reset" class="btn-cancel">
+                    Batal
+                </button>
+                <button type="submit" class="btn-save">
+                    Simpan Perubahan
+                </button>
+            </footer>
+        </form>
+    </section>
+</main>
+
+</body>
+</html>

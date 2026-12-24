@@ -1,0 +1,583 @@
+
+/* =================================
+   1. RESET DAN DASAR
+================================= */
+
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ad78c7;
+}
+
+main {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+    align-items: stretch;
+}
+
+
+/* =================================
+   2. SIDEBAR
+================================= */
+
+.sidebar {
+    flex: 0 0 35%;
+    background-color: #62409f;
+    color: white;
+    padding: 35px 30px;
+    text-align: center;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 65px;
+}
+
+.profile {
+    margin-bottom: 35px;
+}
+
+.profile img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile h3 {
+    color: #d8ff00;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.profile p {
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+/* =================================
+   3. NAVIGASI
+================================= */
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    margin-bottom: 15px;
+}
+
+nav a {
+    display: block;
+    padding: 13px 10px;
+    background-color: #fffbdc;
+    color: #62409f;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+nav a.active,
+nav a:hover {
+    background-color: #d8ff00;
+}
+
+.logout {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 9px 25px;
+    background-color: #d8ff00;
+    color: #62409f;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* =================================
+   4. KONTEN UTAMA
+================================= */
+
+.content {
+    flex: 1;
+    min-width: 0;
+    background-color: #ad78c7;
+    padding: 35px 45px;
+    position: relative;
+}
+
+/* HEADER KONTEN */
+
+.content-header {
+    margin-bottom: 45px;
+}
+
+.content-header h1 {
+    color: #d8ff00;
+    font-size: 36px;
+    font-style: italic;
+    text-align: right;
+    margin-bottom: 55px;
+}
+
+.content-header h2 {
+    color: white;
+    font-size: 24px;
+}
+
+/* =================================
+   5. FORM UMUM
+================================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+fieldset {
+    border: none;
+    min-width: 0;
+}
+
+legend {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* FORM DUA KOLOM */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 35px;
+}
+
+/* INPUT DAN LABEL */
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.field label {
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.field input {
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 13px;
+}
+
+.field input:focus {
+    outline: 2px solid #d8ff00;
+}
+
+/* =================================
+   6. FOTO PROFIL
+================================= */
+
+.photo-section {
+    color: white;
+}
+
+.photo-section > p {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.photo-section figure {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 15px;
+}
+
+.photo-section figure img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.photo-section figcaption {
+    font-size: 12px;
+}
+
+.photo-section input[type="file"] {
+    display: none;
+}
+
+.upload-button {
+    display: inline-block;
+    background: white;
+    color: #62409f;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* =================================
+   7. ORGANISASI
+================================= */
+
+.btn-add {
+    align-self: flex-end;
+    background: white;
+    color: #62409f;
+    border: 2px solid #62409f;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* =================================
+   8. PENGATURAN PASSWORD
+================================= */
+
+.password-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.password-section .field {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+}
+
+.password-section .field label {
+    font-size: 13px;
+}
+
+.password-section .field input {
+    height: 40px;
+}
+
+/* =================================
+   9. PREFERENSI DAN KEAMANAN
+================================= */
+
+.security-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.toggle-field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 12px 15px;
+    border-radius: 5px;
+    gap: 15px;
+    color: #62409f;
+    cursor: pointer;
+}
+
+.toggle-field span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.toggle-field strong {
+    font-size: 13px;
+}
+
+.toggle-field small {
+    font-size: 10px;
+    color: #777;
+}
+
+.toggle-field input {
+    width: 20px;
+    height: 20px;
+    accent-color: #62409f;
+}
+
+/* =================================
+   10. HAPUS AKUN
+================================= */
+
+.delete-section {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.delete-section h3 {
+    color: #ed5260;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.delete-section p {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.btn-delete {
+    background: #ed5260;
+    color: white;
+}
+
+/* =================================
+   11. TOMBOL FORM
+================================= */
+
+button {
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn-cancel {
+    background: white;
+    color: #62409f;
+    border: 1px solid #62409f;
+}
+
+.btn-save {
+    background: #62409f;
+    color: white;
+}
+
+/* =================================
+   12. RESPONSIVE TABLET
+================================= */
+
+@media screen and (max-width: 900px) {
+
+    main {
+        width: 96%;
+        margin: 20px auto;
+        min-height: 600px;
+    }
+
+    .sidebar {
+        flex-basis: 32%;
+        padding: 25px 15px;
+    }
+
+    .sidebar h2 {
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+
+    .profile img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .content {
+        padding: 25px;
+    }
+
+    .content-header h1 {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+
+    .content-header h2 {
+        font-size: 20px;
+    }
+
+    .form-grid {
+        gap: 15px;
+    }
+}
+
+/* =================================
+   13. RESPONSIVE HP
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 100%;
+        margin: 0;
+        flex-direction: column;
+    }
+
+    /* SIDEBAR MENJADI BAGIAN ATAS */
+
+    .sidebar {
+        width: 100%;
+        flex-basis: auto;
+        padding: 20px 15px;
+    }
+
+    .sidebar h2 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .profile {
+        margin-bottom: 15px;
+    }
+
+    .profile img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .profile h3 {
+        font-size: 16px;
+        margin-top: 8px;
+    }
+
+    .profile p {
+        font-size: 12px;
+    }
+
+    /* NAVIGASI HORIZONTAL */
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav li {
+        margin: 0;
+        flex: 1 1 130px;
+    }
+
+    nav a {
+        font-size: 11px;
+        padding: 10px 5px;
+    }
+
+    .logout {
+        margin-top: 15px;
+    }
+
+    /* KONTEN */
+
+    .content {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .content-header {
+        margin-bottom: 30px;
+    }
+
+    .content-header h1 {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+
+    .content-header h2 {
+        font-size: 20px;
+    }
+
+    /* FORM SATU KOLOM */
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .field input {
+        height: 42px;
+    }
+
+    .password-section .field {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .toggle-field {
+        padding: 12px;
+    }
+
+    .form-footer {
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+
+    .form-footer button {
+        flex: 1;
+    }
+}
+
+/* =================================
+   14. RESPONSIVE HP KECIL
+================================= */
+
+@media screen and (max-width: 360px) {
+
+    .content {
+        padding: 20px 14px;
+    }
+
+    .content-header h1 {
+        font-size: 22px;
+    }
+
+    .content-header h2 {
+        font-size: 17px;
+    }
+
+    nav li {
+        flex-basis: 100%;
+    }
+
+    .photo-section figure {
+        margin-bottom: 12px;
+    }
+
+    .form-footer {
+        flex-direction: column;
+    }
+
+    .form-footer button {
+        width: 100%;
+    }
+}

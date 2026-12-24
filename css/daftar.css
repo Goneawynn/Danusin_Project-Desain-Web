@@ -332,6 +332,10 @@ body {
     background-color: #B980D2;
 }
 
+.color-button {
+    color: var(--putih);
+    text-decoration: none;
+}
 
 /* =========================
    PEMBATAS SOSIAL MEDIA

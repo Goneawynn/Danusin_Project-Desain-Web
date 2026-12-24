@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Akun - Danusin!</title>
+    <link rel="stylesheet" href="css/profil.css">
+</head>
+
+<body>
+
+<main>
+    <aside class="sidebar">
+        <h2>Profil Pengguna</h2>
+
+        <figure class="profile">
+            <img src="profil.png" alt="Foto Profil Pengguna">
+            <figcaption>
+                <h3>Kelompok 1</h3>
+                <p>Mahasiswa UNJ</p>
+            </figcaption>
+        </figure>
+
+        <nav aria-label="Navigasi Profil">
+            <ul>
+                <li>
+                    <a href="informasi-akun.html"
+                       class="active" aria-current="page">
+                        Informasi Akun
+                    </a>
+                </li>
+                <li>
+                    <a href="organisasi.html">
+                        Organisasi / Prodi
+                    </a>
+                </li>
+                <li>
+                    <a href="pengaturan.html">
+                        Pengaturan Akun
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <a href="index.html" class="logout">Keluar</a>
+    </aside>
+
+    <section class="content">
+        <header class="content-header">
+            <h1>Danusin!</h1>
+            <h2>Informasi Akun</h2>
+        </header>
+
+        <form>
+            <fieldset class="form-grid">
+                <legend>Informasi Akun</legend>
+
+                <p class="field">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama"
+                           value="Kelompok 1">
+                </p>
+
+                <p class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email"
+                           placeholder="kelompok1@mhs.unj.ac.id">
+                </p>
+
+                <p class="field">
+                    <label for="nim">NIM</label>
+                    <input type="text" id="nim"
+                           placeholder="15126XXXXX">
+                </p>
+
+                <p class="field">
+                    <label for="telepon">Nomor Telepon</label>
+                    <input type="tel" id="telepon"
+                           placeholder="08XXX-XXXX-XXXX">
+                </p>
+
+                <p class="field">
+                    <label for="fakultas">Fakultas</label>
+                    <input type="text" id="fakultas"
+                           value="Fakultas Teknik">
+                </p>
+
+                <p class="field">
+                    <label for="status">Status</label>
+                    <input type="text" id="status"
+                           value="Mahasiswa">
+                </p>
+            </fieldset>
+
+            <fieldset class="photo-section">
+                <legend>Foto Profil</legend>
+
+                <p>Foto ini akan ditampilkan di profil kamu
+                   dan saat bertransaksi.</p>
+
+                <figure>
+                    <img src="profil.png" alt="Foto Profil">
+                    <figcaption>Format: JPG, PNG</figcaption>
+                </figure>
+
+                <label for="foto" class="upload-button">
+                    Ubah Foto
+                </label>
+                <input type="file" id="foto"
+                       accept="image/png, image/jpeg">
+            </fieldset>
+
+            <footer class="form-footer">
+                <button type="reset" class="btn-cancel">
+                    Batal
+                </button>
+                <button type="submit" class="btn-save">
+                    Simpan Perubahan
+                </button>
+            </footer>
+        </form>
+    </section>
+</main>
+
+</body>
+</html>

@@ -1,10 +1,174 @@
-<html lang="en">
+
+<!DOCTYPE html>
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Profil Pengguna - Danusin!</title>
+
+    <link rel="stylesheet" href="css/profil.css">
 </head>
 <body>
-    
+
+    <header>
+        <h1>Danusin!</h1>
+    </header>
+
+    <main>
+
+        <aside>
+            <section>
+                <h2>Profil Pengguna</h2>
+                <figure>
+                    <img src="profil.png" alt="Foto Profil Pengguna">
+                    <figcaption>
+                        <h3>Kelompok 1</h3>
+                        <p>Mahasiswa UNJ</p>
+                    </figcaption>
+                </figure>
+            </section>
+
+            <nav aria-label="Navigasi Profil">
+                <ul>
+                    <li><a href="#informasi-akun">Informasi Akun</a></li>
+                    <li><a href="#organisasi">Organisasi / Prodi</a></li>
+                    <li><a href="#pengaturan">Pengaturan Akun</a></li>
+                </ul>
+            </nav>
+
+            <button type="button">Keluar</button>
+        </aside>
+
+        <section id="informasi-akun">
+            <header>
+                <h2>Informasi Akun</h2>
+            </header>
+
+            <form>
+                <fieldset>
+                    <legend>Data Pengguna</legend>
+
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" value="Kelompok 1">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email">
+
+                    <label for="nim">NIM</label>
+                    <input type="text" id="nim">
+
+                    <label for="telepon">Nomor Telepon</label>
+                    <input type="tel" id="telepon">
+
+                    <label for="fakultas">Fakultas</label>
+                    <input type="text" id="fakultas" value="Fakultas Teknik">
+
+                    <label for="status">Status</label>
+                    <input type="text" id="status" value="Mahasiswa">
+                </fieldset>
+
+                <section>
+                    <h3>Foto Profil</h3>
+                    <p>Foto ini akan ditampilkan di profil kamu dan saat bertransaksi.</p>
+
+                    <figure>
+                        <img src="profil.png" alt="Foto Profil">
+                        <figcaption>Format: JPG, PNG</figcaption>
+                    </figure>
+
+                    <input type="file" accept="image/png, image/jpeg">
+                </section>
+
+                <button type="reset">Batal</button>
+                <button type="submit">Simpan Perubahan</button>
+            </form>
+        </section>
+
+        <section id="organisasi">
+            <header>
+                <h2>Organisasi / Prodi</h2>
+            </header>
+
+            <form>
+                <fieldset>
+                    <legend>Informasi Pendidikan</legend>
+
+                    <label for="fakultas-organisasi">Fakultas</label>
+                    <input type="text" id="fakultas-organisasi"
+                           value="Fakultas Teknik">
+
+                    <label for="prodi">Program Studi</label>
+                    <input type="text" id="prodi" value="PTIK">
+
+                    <label for="angkatan">Angkatan</label>
+                    <input type="number" id="angkatan" value="2025">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Organisasi / UKM</legend>
+
+                    <label for="organisasi1">Organisasi Pertama</label>
+                    <input type="text" id="organisasi1" value="BEM Prodi">
+
+                    <label for="organisasi2">Organisasi Kedua</label>
+                    <input type="text" id="organisasi2"
+                           value="UKM Badminton UNJ">
+
+                    <button type="button">Tambah Organisasi</button>
+                </fieldset>
+
+                <button type="reset">Batal</button>
+                <button type="submit">Simpan Perubahan</button>
+            </form>
+        </section>
+
+        <section id="pengaturan">
+            <header>
+                <h2>Pengaturan Akun</h2>
+            </header>
+
+            <form>
+                <fieldset>
+                    <legend>Ubah Kata Sandi</legend>
+
+                    <label for="password-lama">Kata Sandi Saat Ini</label>
+                    <input type="password" id="password-lama">
+
+                    <label for="password-baru">Kata Sandi Baru</label>
+                    <input type="password" id="password-baru">
+
+                    <label for="konfirmasi-password">
+                        Konfirmasi Kata Sandi Baru
+                    </label>
+                    <input type="password" id="konfirmasi-password">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferensi & Keamanan</legend>
+
+                    <label for="privasi">Privasi Akun</label>
+                    <input type="checkbox" id="privasi">
+
+                    <label for="notifikasi">Notifikasi Email</label>
+                    <input type="checkbox" id="notifikasi" checked>
+                </fieldset>
+
+                <section>
+                    <h3>Hapus Akun</h3>
+                    <p>Hapus akun secara permanen dari sistem.</p>
+                    <button type="button">Hapus Akun</button>
+                </section>
+
+                <button type="reset">Batal</button>
+                <button type="submit">Simpan Perubahan</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Danusin! - Semua Hak Dilindungi.</p>
+    </footer>
+
 </body>
 </html>
