@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Danusin</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="css/login.css">
+
+    <!-- Menggunakan Font Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CONTAINER UTAMA -->
+    <main class="container">
+
+        <!-- BAGIAN KIRI: FORM LOGIN -->
+        <section class="form-section">
+
+            <form class="form-login">
+
+                <!-- JUDUL -->
+                <h1>
+                    Selamat Datang<br>
+                    di <span>Danusin!</span>
+                </h1>
+
+                <!-- DESKRIPSI -->
+                <p class="subtitle">
+                    Platform resmi jual-beli danusan antar
+                    mahasiswa Universitas Negeri Jakarta.
+                </p>
+
+                <!-- INPUT EMAIL -->
+                <label for="email">Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
+
+                <!-- INPUT PASSWORD -->
+                <label for="password">Kata sandi</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    required
+                >
+
+                <!-- LUPA PASSWORD -->
+                <p class="lupa-password">
+                    <a href="#">Lupa password?</a>
+                </p>
+
+                <!-- TOMBOL LOGIN -->
+                <button type="submit" class="btn-login">
+                    Masuk
+                </button>
+
+                <!-- PEMBATAS SOSIAL MEDIA -->
+                <section class="atau">
+                    <span></span>
+                    Atau masuk dengan
+                    <span></span>
+                </section>
+
+                <!-- TOMBOL GOOGLE DAN MICROSOFT -->
+                <section class="social">
+
+                    <button type="button">
+                        Google
+                    </button>
+
+                    <button type="button">
+                        Microsoft
+                    </button>
+
+                </section>
+
+                <!-- LINK DAFTAR -->
+                <p class="daftar">
+                    Belum punya akun?
+                    <a href="daftar.html">Daftar</a>
+                </p>
+
+            </form>
+
+        </section>
+
+
+        <!-- PEMBATAS TENGAH -->
+        <aside class="pembatas"></aside>
+
+
+        <!-- BAGIAN KANAN: SLIDE INFORMASI -->
+        <section class="slide-section">
+
+            <section class="slider">
+
+                <!-- SLIDE 1: BEBAS JUALAN -->
+                <article class="slide slide1">
+
+                    <figure class="gambar">
+                        <img src="assets/burger.png" alt="Ilustrasi burger">
+                    </figure>
+
+                    <figure class="deskripsi">
+
+                        <img
+                            src="gambar/bubble1.png"
+                            alt=""
+                            class="background-deskripsi"
+                        >
+
+                        <figcaption class="teks-deskripsi">
+                            <h2>Bebas Jualan Tanpa Keliling Kampus!</h2>
+
+                            <p>
+                                Pajang produk danusan organisasimu
+                                dengan mudah di etalase digital khusus UNJ.
+                                Jangkau lebih banyak pembeli tanpa perlu
+                                repot menawarkan produk secara langsung.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                </article>
+
+
+                <!-- SLIDE 2: TRANSAKSI CASHLESS -->
+                <article class="slide slide2">
+
+                    <figure class="gambar gambar-transaksi">
+                        <span class="ikon">💳</span>
+                    </figure>
+
+                    <figure class="deskripsi">
+
+                        <img
+                            src="assets/bubble-2.png"
+                            alt=""
+                            class="background-deskripsi"
+                        >
+
+                        <figcaption class="teks-deskripsi">
+                            <h2>Transaksi Cashless & Kuota Terukur</h2>
+
+                            <p>
+                                Nikmati kemudahan pembayaran digital
+                                untuk setiap transaksi. Pantau jumlah
+                                pesanan dan kuota penjualan dengan
+                                lebih mudah melalui Danusin.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                </article>
+
+
+                <!-- SLIDE 3: AMBIL PESANAN -->
+                <article class="slide slide3">
+
+                    <figure class="gambar">
+                        <img src="assets/kurir.png" alt="Ilustrasi pengantaran pesanan">
+                    </figure>
+
+                    <figure class="deskripsi">
+
+                        <img
+                            src="assets/bubble-3.png"
+                            alt=""
+                            class="background-deskripsi"
+                        >
+
+                        <figcaption class="teks-deskripsi">
+                            <h2>Ambil Pesanan Tepat Waktu</h2>
+
+                            <p>
+                                Temukan lokasi pick-up yang jelas
+                                di peta dan nikmati koordinasi
+                                pengambilan barang yang lebih mudah
+                                bersama penjual.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                </article>
+
+
+                <!-- SLIDE 4: VERIFIKASI -->
+                <article class="slide slide4">
+
+                    <figure class="gambar gambar-verifikasi">
+                        <span class="ikon">🔒</span>
+                    </figure>
+
+                    <figure class="deskripsi">
+
+                        <img
+                            src="assets/bubble-4.png"
+                            alt=""
+                            class="background-deskripsi"
+                        >
+
+                        <figcaption class="teks-deskripsi">
+                            <h2>100% Terverifikasi & Bebas Bodong</h2>
+
+                            <p>
+                                Semua penjual terdaftar sebagai
+                                bagian dari lingkungan kampus.
+                                Bertransaksi dengan lebih tenang
+                                melalui sistem verifikasi Danusin.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                </article>
+
+            </section>
+
+
+            <!-- INDIKATOR SLIDE -->
+            <nav class="indikator" aria-label="Indikator slide">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </nav>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

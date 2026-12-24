@@ -1,0 +1,638 @@
+
+/* =========================
+   PENGATURAN DASAR
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* WARNA WEBSITE */
+
+:root {
+    --ungu-utama: #6440A2;
+    --ungu-muda: #AA76CB;
+    --ungu-pembatas: #B45FBA;
+    --lime: #D5FF00;
+    --putih: #FFFFFF;
+    --kuning-muda: #FAFFB5;
+}
+
+
+/* BODY */
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--putih);
+    min-height: 100vh;
+}
+
+
+/* =========================
+   CONTAINER UTAMA
+========================= */
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1fr 8px 1fr;
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   BAGIAN FORM LOGIN
+========================= */
+
+.form-section {
+    background-color: var(--ungu-utama);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+
+/* FORM */
+
+.form-login {
+    width: 100%;
+    max-width: 370px;
+}
+
+
+/* JUDUL FORM */
+
+.form-login h1 {
+    color: var(--putih);
+
+    font-size: 30px;
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    margin-bottom: 10px;
+}
+
+
+/* WARNA DANUSIN */
+
+.form-login h1 span {
+    color: var(--lime);
+    font-style: italic;
+}
+
+
+/* SUBTITLE */
+
+.subtitle {
+    color: var(--putih);
+
+    font-size: 11px;
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+}
+
+
+/* LABEL INPUT */
+
+.form-login label {
+    display: block;
+
+    color: var(--putih);
+
+    font-size: 12px;
+
+    margin-bottom: 5px;
+}
+
+
+/* KOLOM INPUT */
+
+.form-login input {
+    width: 100%;
+    height: 38px;
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 0 12px;
+    margin-bottom: 12px;
+
+    outline: none;
+
+    background-color: var(--putih);
+
+    font-family: inherit;
+}
+
+
+/* EFEK INPUT */
+
+.form-login input:focus {
+    outline: 2px solid var(--lime);
+}
+
+
+/* =========================
+   LUPA PASSWORD
+========================= */
+
+.lupa-password {
+    text-align: right;
+
+    margin-top: -5px;
+    margin-bottom: 12px;
+}
+
+.lupa-password a {
+    color: var(--lime);
+
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.lupa-password a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   TOMBOL LOGIN
+========================= */
+
+.btn-login {
+    width: 100%;
+    height: 38px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: var(--ungu-muda);
+    color: var(--putih);
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background-color: #B980D2;
+}
+
+
+/* =========================
+   PEMBATAS SOSIAL MEDIA
+========================= */
+
+.atau {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--putih);
+    font-size: 11px;
+
+    margin: 18px 0 12px;
+}
+
+.atau span {
+    flex: 1;
+    height: 1px;
+
+    background-color: #BBA7D5;
+}
+
+
+/* =========================
+   TOMBOL GOOGLE DAN MICROSOFT
+========================= */
+
+.social {
+    display: flex;
+    gap: 8px;
+}
+
+.social button {
+    width: 50%;
+    height: 36px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: var(--putih);
+    color: var(--ungu-utama);
+
+    font-family: inherit;
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+.social button:hover {
+    background-color: #F0E9F7;
+}
+
+
+/* =========================
+   LINK DAFTAR
+========================= */
+
+.daftar {
+    color: var(--putih);
+
+    font-size: 11px;
+    text-align: center;
+
+    margin-top: 17px;
+}
+
+.daftar a {
+    color: var(--lime);
+
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.daftar a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   PEMBATAS TENGAH
+========================= */
+
+.pembatas {
+    background-color: var(--ungu-pembatas);
+}
+
+
+/* =========================
+   BAGIAN SLIDE
+========================= */
+
+.slide-section {
+    background-color: var(--kuning-muda);
+
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* TEMPAT SLIDE */
+
+.slider {
+    position: relative;
+    min-height: 430px;
+}
+
+
+/* SEMUA SLIDE */
+
+.slide {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+
+    animation: gantiSlide 12s infinite;
+}
+
+
+/* WAKTU KEMUNCULAN SLIDE */
+
+.slide1 {
+    animation-delay: 0s;
+}
+
+.slide2 {
+    animation-delay: 3s;
+}
+
+.slide3 {
+    animation-delay: 6s;
+}
+
+.slide4 {
+    animation-delay: 9s;
+}
+
+
+/* ANIMASI SLIDE OTOMATIS */
+
+@keyframes gantiSlide {
+
+    0% {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    5% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    25% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    30% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   GAMBAR ILUSTRASI
+========================= */
+
+.gambar {
+    position: absolute;
+
+    right: 3%;
+    bottom: 0;
+
+    width: 125px;
+    height: 125px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2;
+}
+
+.gambar img {
+    width: 100%;
+    max-height: 125px;
+
+    object-fit: contain;
+}
+
+
+/* IKON TRANSAKSI DAN VERIFIKASI */
+
+.ikon {
+    font-size: 65px;
+}
+
+
+/* =========================
+   BUBBLE DESKRIPSI
+========================= */
+
+.deskripsi {
+    position: relative;
+
+    width: 60%;
+    max-width: 480px;
+
+    margin: 0 auto;
+
+    background: none;
+}
+
+
+/* GAMBAR BACKGROUND BUBBLE */
+
+.background-deskripsi {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    max-width: 100%;
+}
+
+
+/* TEKS DI ATAS BUBBLE */
+
+.teks-deskripsi {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 15% 18%;
+
+    z-index: 1;
+}
+
+
+/* JUDUL SLIDE */
+
+.teks-deskripsi h2 {
+    color: var(--putih);
+
+    font-size: 18px;
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+
+/* DESKRIPSI SLIDE */
+
+.teks-deskripsi p {
+    color: var(--putih);
+
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   INDIKATOR SLIDE
+========================= */
+
+.indikator {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+
+    margin-top: 10px;
+}
+
+.indikator span {
+    width: 7px;
+    height: 7px;
+
+    background-color: var(--ungu-muda);
+
+    border-radius: 50%;
+}
+
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .container {
+        grid-template-columns: 1fr 8px 1fr;
+    }
+
+    .form-section,
+    .slide-section {
+        padding: 25px;
+    }
+
+    .form-login h1 {
+        font-size: 26px;
+    }
+
+    .slider {
+        min-height: 380px;
+    }
+
+    .deskripsi {
+        width: 75%;
+    }
+
+    .teks-deskripsi h2 {
+        font-size: 16px;
+    }
+
+    .teks-deskripsi p {
+        font-size: 10px;
+    }
+
+    .gambar {
+        width: 100px;
+        height: 100px;
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        grid-template-columns: 1fr;
+        min-height: 100vh;
+    }
+
+    /* FORM DI ATAS */
+
+    .form-section {
+        min-height: 520px;
+        padding: 40px 25px;
+    }
+
+    .form-login {
+        max-width: 400px;
+    }
+
+    .form-login h1 {
+        font-size: 28px;
+    }
+
+    /* PEMBATAS */
+
+    .pembatas {
+        height: 8px;
+    }
+
+    /* SLIDE DI BAWAH */
+
+    .slide-section {
+        min-height: 430px;
+        padding: 25px 20px;
+    }
+
+    .slider {
+        min-height: 350px;
+    }
+
+    .deskripsi {
+        width: 75%;
+        max-width: 400px;
+    }
+
+    .teks-deskripsi h2 {
+        font-size: 14px;
+    }
+
+    .teks-deskripsi p {
+        font-size: 9px;
+    }
+
+    .gambar {
+        width: 100px;
+        height: 100px;
+
+        right: 0;
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE HP KECIL
+========================= */
+
+@media (max-width: 360px) {
+
+    .form-section {
+        padding: 35px 18px;
+    }
+
+    .slide-section {
+        padding: 20px 15px;
+    }
+
+    .form-login h1 {
+        font-size: 25px;
+    }
+
+    .deskripsi {
+        width: 80%;
+    }
+
+    .teks-deskripsi h2 {
+        font-size: 13px;
+    }
+
+    .teks-deskripsi p {
+        font-size: 9px;
+    }
+
+}
