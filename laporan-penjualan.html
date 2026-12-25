@@ -4,180 +4,288 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Verifikasi Panitia - Danus.In</title>
+    <title>Laporan Penjualan - Danus.In</title>
 
-    <link rel="stylesheet" href="css/verifikasi.css">
+    <link rel="stylesheet" href="css/dashboard-penjual.css">
 </head>
+
 <body>
 
-    <section class="layout-wrapper">
+<main class="seller-layout">
 
-        <!-- SIDEBAR -->
-        <aside class="sidebar">
-            <header class="brand-logo">
-                Danusin!
-            </header>
+    <!-- SIDEBAR -->
+    <aside class="seller-sidebar">
+        <header class="seller-brand">
+            Danusin!
+        </header>
 
-            <nav class="sidebar-menu" aria-label="Menu utama">
-                <a href="verifikasi-panitia.html" class="menu-item active">
-                    Verifikasi Panitia
-                </a>
-            </nav>
-        </aside>
+        <nav class="seller-nav" aria-label="Navigasi Penjual">
+            <a href="dashboard-penjual.html">Dashboard</a>
+            <a href="kelola-produk.html">Kelola Produk</a>
+            <a href="kelola-po.html">Kelola PO</a>
+            <a href="kelola-pemesanan.html">Kelola Pemesanan</a>
+            <a href="komunikasi-penjual.html">Komunikasi</a>
+            <a href="laporan-penjualan.html" class="active" aria-current="page">
+                Laporan Penjualan
+            </a>
+        </nav>
+    </aside>
 
-        <!-- KONTEN UTAMA -->
-        <main class="main-content">
+    <!-- KONTEN UTAMA -->
+    <section class="seller-main">
 
-            <a href="dashboard-penjual.html" class="btn-kembali">
-                <span class="icon-panah">←</span> Kembali
+        <!-- TOPBAR -->
+       <header class="seller-topbar">
+    <button class="btn-notif" type="button" title="Notifikasi">
+        <img src="gambar/ikon-notif.png" alt="Notifikasi">
+    </button>
+
+    <a href="informasi-akun.html" class="profile-link" aria-label="Buka profil">
+        <img
+            src="gambar/profil.png"
+            alt="Foto Profil Pengguna"
+            class="avatar-user"
+        >
+    </a>
+</header>
+
+        <!-- JUDUL HALAMAN -->
+        <header class="section-header-row">
+            <h1>Laporan Penjualan</h1>
+        </header>
+
+        <!-- STATISTIK PENJUALAN -->
+        <section class="stats-grid" aria-label="Ringkasan Penjualan">
+
+            <article class="stat-card">
+                <span class="stat-label">Total Penjualan</span>
+                <span class="stat-value">Rp.800.000</span>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-label">Total Pesanan</span>
+                <span class="stat-value">30</span>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-label">Pembeli</span>
+                <span class="stat-value">16</span>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-label">Produk Terjual</span>
+                <span class="stat-value">50</span>
+            </article>
+
+        </section>
+
+        <!-- LAPORAN PESANAN -->
+        <section class="content-card-wrapper">
+
+            <section class="yellow-panel">
+
+                <header class="report-card-header">
+                    <h2 class="report-title-underline">Pesanan</h2>
+
+                    <button class="btn-export" type="button">
+                        Export
+                    </button>
+                </header>
+
+                <!-- TABEL PESANAN -->
+                <section class="order-table-wrapper" aria-label="Data Pesanan">
+
+                    <table class="order-table">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Tanggal</th>
+                                <th scope="col">No.<br>Pesanan</th>
+                                <th scope="col">Produk</th>
+                                <th scope="col">Pembeli</th>
+                                <th scope="col">Total</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>12/10/2026</td>
+                                <td class="order-id">#DN0126</td>
+                                <td>Dimsum Ayam<br>(2 box)</td>
+                                <td>Shifan</td>
+                                <td class="order-total">Rp. 24.000</td>
+                                <td>
+                                    <span class="status-pill konfirmasi">
+                                        Pembayaran Dikonfirmasi
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>24/10/2026</td>
+                                <td class="order-id">#DN0226</td>
+                                <td>Risol Mayo<br>(2 Pcs)</td>
+                                <td>Citra</td>
+                                <td class="order-total">Rp. 10.000</td>
+                                <td>
+                                    <span class="status-text-only selesai">
+                                        Selesai
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>25/10/2026</td>
+                                <td class="order-id">#DN0326</td>
+                                <td>Dimsum Ayam<br>(2 box)</td>
+                                <td>Nashwan</td>
+                                <td class="order-total">Rp. 24.000</td>
+                                <td>
+                                    <span class="status-text-only siap">
+                                        Siap diambil
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>25/10/2026</td>
+                                <td class="order-id">#DN0426</td>
+                                <td>Saynana<br>(2 Pcs)</td>
+                                <td>Memet</td>
+                                <td class="order-total">Rp. 30.000</td>
+                                <td>
+                                    <span class="status-text-only diproses">
+                                        Diproses
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>25/10/2026</td>
+                                <td class="order-id">#DN0526</td>
+                                <td>Dimsum Ayam<br>(2 box)</td>
+                                <td>Putri</td>
+                                <td class="order-total">Rp. 24.000</td>
+                                <td>
+                                    <span class="status-text-only menunggu">
+                                        Menunggu Pembayaran
+                                    </span>
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </section>
+
+                <!-- PAGINATION -->
+                <nav class="report-pagination-right" aria-label="Navigasi halaman pesanan">
+                    <section class="pagination-group">
+                        <a href="#" class="page-btn" aria-label="Halaman sebelumnya">&lt;</a>
+                        <a href="#" class="page-btn active" aria-current="page">1</a>
+                        <a href="#" class="page-btn">2</a>
+                        <a href="#" class="page-btn">3</a>
+                        <a href="#" class="page-btn">4</a>
+                        <a href="#" class="page-btn">5</a>
+                        <a href="#" class="page-btn">6</a>
+                    </section>
+                </nav>
+
+            </section>
+
+            <!-- TOMBOL CHAT -->
+            <a href="chat-obrolan.html" class="floating-chat-btn" title="Obrolan" aria-label="Buka obrolan">
+
+                <img src="gambar/ikon-chat.png" alt="Chat">
             </a>
 
-            <!-- HEADER HALAMAN -->
-            <header class="page-header">
-                <h1>Verifikasi Panitia</h1>
+        </section>
 
-                <section class="status-info">
-                    <span class="badge-shield">🛡</span>
-                    <strong>Status Verifikasi</strong>
-                </section>
+        <!-- GRAFIK PENJUALAN -->
+        <section class="yellow-panel report-second-card">
 
-                <p class="status-text">Belum Terverifikasi</p>
-                <p class="subtitle">Lengkapi data kepanitiaanmu!</p>
+            <header class="report-card-header">
+                <h2 class="report-title-underline">Grafik Penjualan</h2>
+
+                <button class="btn-export" type="button">
+                    Export
+                </button>
             </header>
 
-            <!-- LANGKAH 1 -->
-            <section class="step-card">
-                <header class="step-header">
-                    <span class="step-number">1.</span>
+            <figure class="chart-box" aria-label="Grafik perkembangan penjualan">
+                <svg viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grafik penjualan menunjukkan tren meningkat">
 
-                    <section>
-                        <h2>Daftar sebagai Penjual</h2>
-                        <p>Lengkapi informasi dasar toko dan data diri</p>
-                    </section>
-                </header>
-            </section>
+                    <defs>
+                        <linearGradient id="purpleAreaReport" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#6440A2" stop-opacity="0.65"/>
+                            <stop offset="100%" stop-color="#6440A2" stop-opacity="0.05"/>
+                        </linearGradient>
+                    </defs>
 
-            <!-- LANGKAH 2 -->
-            <section class="step-card">
+                    <line x1="10" y1="15" x2="590" y2="15" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="10" y1="45" x2="590" y2="45" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="10" y1="75" x2="590" y2="75" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="10" y1="105" x2="590" y2="105" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="10" y1="135" x2="590" y2="135" stroke="#8A76A8" stroke-width="1"/>
 
-                <header class="step-header">
-                    <span class="step-number">2.</span>
+                    <line x1="10" y1="15" x2="10" y2="135" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="106" y1="15" x2="106" y2="135" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="203" y1="15" x2="203" y2="135" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="300" y1="15" x2="300" y2="135" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="396" y1="15" x2="396" y2="135" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="493" y1="15" x2="493" y2="135" stroke="#8A76A8" stroke-width="1"/>
+                    <line x1="590" y1="15" x2="590" y2="135" stroke="#8A76A8" stroke-width="1"/>
 
-                    <section>
-                        <h2>Unggah Dokumen Kegiatan</h2>
-                        <p>Unggah dokumen yang diperlukan sesuai ketentuan panitia</p>
-                    </section>
-                </header>
+                    <polygon
+                        points="10,120 106,96 203,80 300,64 396,74 493,56 590,42 590,135 10,135"
+                        fill="url(#purpleAreaReport)"
+                    />
 
-                <form class="upload-grid">
+                    <polyline
+                        points="10,120 106,96 203,80 300,64 396,74 493,56 590,42"
+                        fill="none"
+                        stroke="#58368E"
+                        stroke-width="2"
+                    />
 
-                    <section class="upload-group">
-                        <label for="ktm">KTM Identitas mahasiswa</label>
+                    <circle cx="10" cy="120" r="4.5" fill="#58368E"/>
+                    <circle cx="106" cy="96" r="4.5" fill="#58368E"/>
+                    <circle cx="203" cy="80" r="4.5" fill="#58368E"/>
+                    <circle cx="300" cy="64" r="4.5" fill="#58368E"/>
+                    <circle cx="396" cy="74" r="4.5" fill="#58368E"/>
+                    <circle cx="493" cy="56" r="4.5" fill="#58368E"/>
+                    <circle cx="590" cy="42" r="4.5" fill="#58368E"/>
 
-                        <label class="upload-box" for="ktm">
-                            <input
-                                type="file"
-                                id="ktm"
-                                name="ktm"
-                                accept=".jpg,.jpeg,.png,.pdf"
-                                hidden
-                            >
+                </svg>
 
-                            <span class="upload-icon">⇪</span>
-                            <span class="upload-title">Klik untuk unggah</span>
-                            <span class="upload-hint">JPG, PNG, PDF</span>
-                            <span class="upload-hint">Maks 2MB</span>
-                        </label>
-                    </section>
+            </figure>
 
-                    <section class="upload-group">
-                        <label for="surat">Surat izin proposal/kegiatan</label>
-
-                        <label class="upload-box" for="surat">
-                            <input
-                                type="file"
-                                id="surat"
-                                name="surat"
-                                accept=".jpg,.jpeg,.png,.pdf"
-                                hidden
-                            >
-
-                            <span class="upload-icon">⇪</span>
-                            <span class="upload-title">Klik untuk unggah</span>
-                            <span class="upload-hint">JPG, PNG, PDF</span>
-                            <span class="upload-hint">Maks 2MB</span>
-                        </label>
-                    </section>
-
-                    <section class="upload-group">
-                        <label for="tambahan">Dokumen tambahan (opsional)</label>
-
-                        <label class="upload-box" for="tambahan">
-                            <input
-                                type="file"
-                                id="tambahan"
-                                name="tambahan"
-                                accept=".jpg,.jpeg,.png,.pdf"
-                                hidden
-                            >
-
-                            <span class="upload-icon">⇪</span>
-                            <span class="upload-title">Klik untuk unggah</span>
-                            <span class="upload-hint">JPG, PNG, PDF</span>
-                            <span class="upload-hint">Maks 2MB</span>
-                        </label>
-                    </section>
-
-                </form>
-            </section>
-
-            <!-- LANGKAH 3 -->
-            <section class="step-card">
-
-                <header class="step-header">
-                    <span class="step-number">3.</span>
-
-                    <section>
-                        <h2>Status Verifikasi</h2>
-                        <p>Pantau status verifikasi dokumen yang kamu unggah</p>
-                    </section>
-                </header>
-
-                <section class="stepper" aria-label="Tahapan verifikasi">
-
-                    <section class="step-point active">
-                        <span class="dot"></span>
-                        <span>Menunggu<br>Verifikasi</span>
-                    </section>
-
-                    <span class="step-line"></span>
-
-                    <section class="step-point">
-                        <span class="dot"></span>
-                        <span>Dalam<br>Verifikasi</span>
-                    </section>
-
-                    <span class="step-line"></span>
-
-                    <section class="step-point">
-                        <span class="dot"></span>
-                        <span>Terverifikasi</span>
-                    </section>
-
-                    <span class="step-line"></span>
-
-                    <section class="step-point">
-                        <span class="dot"></span>
-                        <span>Ditolak</span>
-                    </section>
-
-                </section>
-
-            </section>
-
-        </main>
+        </section>
 
     </section>
+
+    <!-- NAVIGASI BAWAH -->
+    <nav class="bottom-nav-floating" aria-label="Navigasi utama">
+
+    <a href="beranda.html" class="bottom-nav-item">
+        <img src="gambar/ikon-beranda.png" alt="" class="nav-ico">
+        <span>Beranda</span>
+    </a>
+
+    <a href="pesanan-saya.html" class="bottom-nav-item">
+        <img src="gambar/ikon-pesanan-saya.png" alt="" class="nav-ico">
+        <span>Pesanan Saya</span>
+    </a>
+
+    <a href="dashboard-penjual.html" class="bottom-nav-item active">
+        <img src="gambar/ikon-dashboard-penjual.png" alt="" class="nav-ico">
+        <span>Dashboard Penjual</span>
+    </a>
+
+    </nav>
+
+</main>
 
 </body>
 </html>

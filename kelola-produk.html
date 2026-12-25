@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelola Produk - Danus.In</title>
+
+    <link rel="stylesheet" href="css/dashboard-penjual.css">
+</head>
+
+<body>
+
+<main class="seller-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="seller-sidebar">
+
+        <header class="seller-brand">
+            Danusin!
+        </header>
+
+        <nav class="seller-nav" aria-label="Navigasi Penjual">
+            <a href="dashboard-penjual.html">Dashboard</a>
+            <a href="kelola-produk.html" class="active" aria-current="page">
+                Kelola Produk
+            </a>
+            <a href="kelola-po.html">Kelola PO</a>
+            <a href="kelola-pemesanan.html">Kelola Pemesanan</a>
+            <a href="komunikasi-penjual.html">Komunikasi</a>
+            <a href="laporan-penjualan.html">Laporan Penjualan</a>
+        </nav>
+
+    </aside>
+
+    <!-- KONTEN UTAMA -->
+    <section class="seller-main">
+
+        <!-- TOPBAR -->
+        <header class="seller-topbar">
+
+            <button class="btn-notif" type="button" title="Notifikasi">
+                <img src="gambar/ikon-notif.png" alt="Notifikasi">
+            </button>
+
+            <a href="informasi-akun.html" class="profile-link" aria-label="Buka profil">
+                <img
+                    src="gambar/profil.png"
+                    alt="Foto Profil Pengguna"
+                    class="avatar-user"
+                >
+            </a>
+
+        </header>
+
+        <!-- JUDUL HALAMAN -->
+        <header class="section-header-row">
+            <h1>Kelola Produk</h1>
+            <a href="#" class="link-lihat-semua">Lihat Semua</a>
+        </header>
+
+        <!-- DAFTAR PRODUK -->
+        <section class="content-card-wrapper">
+
+            <section class="yellow-panel">
+
+                <header>
+                    <h2 class="product-panel-title">Produk Saya</h2>
+                </header>
+
+                <section class="product-list" aria-label="Daftar produk">
+
+                    <!-- PRODUK 1 -->
+                    <article class="product-row">
+
+                        <section class="product-info-left">
+
+                            <img
+                                src="gambar/dimsum-ayam.png"
+                                alt="Dimsum Ayam"
+                                class="product-thumb"
+                            >
+
+                            <section class="product-details">
+                                <h3>Dimsum Ayam</h3>
+                                <p class="product-price">Rp. 15.000</p>
+                                <span class="product-stock">
+                                    <img src="gambar/ikon-pesanan-saya.png" alt="" class="stock-icon">
+                                    Stok 5
+                                </span>
+                            </section>
+
+                        </section>
+
+                        <section class="product-actions">
+                            <button class="btn-edit" type="button">Edit</button>
+                            <button class="btn-hapus" type="button">Hapus</button>
+                        </section>
+
+                    </article>
+
+                    <!-- PRODUK 2 -->
+                    <article class="product-row">
+
+                        <section class="product-info-left">
+
+                            <img
+                                src="gambar/risol-mayo.png"
+                                alt="Risol Mayo"
+                                class="product-thumb"
+                            >
+
+                            <section class="product-details">
+                                <h3>Risol Mayo</h3>
+                                <p class="product-price">Rp. 5.000</p>
+                                <span class="product-stock">
+                                    <img src="gambar/ikon-pesanan-saya.png" alt="" class="stock-icon">
+                                    Stok 2
+                                </span>
+                            </section>
+
+                        </section>
+
+                        <section class="product-actions">
+                            <button class="btn-edit" type="button">Edit</button>
+                            <button class="btn-hapus" type="button">Hapus</button>
+                        </section>
+
+                    </article>
+
+                    <!-- PRODUK 3 -->
+                    <article class="product-row">
+
+                        <section class="product-info-left">
+
+                            <img
+                                src="gambar/bolu-ketan.png"
+                                alt="Bolu Keju Ketan Hitam"
+                                class="product-thumb"
+                            >
+
+                            <section class="product-details">
+                                <h3>Bolu Keju Ketan Hitam</h3>
+                                <p class="product-price">Rp. 6.000</p>
+                                <span class="product-stock">
+                                    <img src="gambar/ikon-pesanan-saya.png" alt="" class="stock-icon">
+                                    Stok 2
+                                </span>
+                            </section>
+
+                        </section>
+
+                        <section class="product-actions">
+                            <button class="btn-edit" type="button">Edit</button>
+                            <button class="btn-hapus" type="button">Hapus</button>
+                        </section>
+
+                    </article>
+
+                </section>
+
+            </section>
+
+            <!-- TOMBOL CHAT -->
+            <a
+                href="chat-obrolan.html"
+                class="floating-chat-btn"
+                title="Obrolan"
+                aria-label="Buka obrolan"
+            >
+                <img src="gambar/ikon-chat.png" alt="">
+            </a>
+
+        </section>
+
+        <!-- TOMBOL TAMBAH PRODUK -->
+        <section class="add-product-row">
+            <button class="btn-tambah-produk" type="button">
+                + Tambah Produk
+            </button>
+        </section>
+
+    </section>
+
+    <!-- NAVIGASI BAWAH -->
+    <nav class="bottom-nav-floating" aria-label="Navigasi utama">
+
+        <a href="beranda.html" class="bottom-nav-item">
+            <img src="gambar/ikon-beranda.png" alt="" class="nav-ico">
+            <span>Beranda</span>
+        </a>
+
+        <a href="pesanan-saya.html" class="bottom-nav-item">
+            <img src="gambar/ikon-pesanan-saya.png" alt="" class="nav-ico">
+            <span>Pesanan Saya</span>
+        </a>
+
+        <a href="dashboard-penjual.html" class="bottom-nav-item active">
+            <img src="gambar/ikon-dashboard-penjual.png" alt="" class="nav-ico">
+            <span>Dashboard Penjual</span>
+        </a>
+
+    </nav>
+
+</main>
+
+</body>
+</html>

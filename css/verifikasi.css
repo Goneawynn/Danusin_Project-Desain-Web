@@ -1,0 +1,406 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --purple-dark: #62409F;
+    --purple-light: #925DB8;
+    --yellow: #FBFFC8;
+    --lime: #D8F000;
+    --white: #FFFFFF;
+    --text-purple: #62409F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--purple-dark);
+    color: var(--text-purple);
+}
+
+/* LAYOUT UTAMA */
+.layout-wrapper {
+    display: grid;
+    grid-template-columns: 34% 66%;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    min-height: 100vh;
+    padding: 35px 25px;
+    background: var(--purple-light);
+}
+
+.brand-logo {
+    margin-bottom: 35px;
+    color: var(--lime);
+    font-size: 34px;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.sidebar-menu {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.menu-item {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    padding: 12px;
+    border-radius: 7px;
+    background: var(--lime);
+    color: var(--text-purple);
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* KONTEN UTAMA */
+.main-content {
+    min-width: 0;
+    min-height: 100vh;
+    padding: 35px 45px;
+    background: var(--purple-dark);
+}
+
+/* TOMBOL KEMBALI */
+.btn-kembali {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    padding: 8px 18px;
+    border-radius: 25px;
+    background: var(--yellow);
+    color: var(--text-purple);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.icon-panah {
+    font-size: 18px;
+}
+
+/* HEADER HALAMAN */
+.page-header {
+    margin-bottom: 25px;
+    color: var(--white);
+}
+
+.page-header h1 {
+    margin-bottom: 18px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.status-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.badge-shield {
+    font-size: 21px;
+}
+
+.status-text {
+    margin-bottom: 5px;
+    color: #FFE58A;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: var(--white);
+    font-size: 14px;
+}
+
+/* KARTU LANGKAH */
+.step-card {
+    margin-bottom: 16px;
+    padding: 20px;
+    border-radius: 10px;
+    background: var(--yellow);
+}
+
+.step-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.step-number {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #DDD8E9;
+    color: var(--text-purple);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.step-header h2 {
+    margin-bottom: 4px;
+    color: var(--text-purple);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.step-header p {
+    color: #78679A;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* FORM UPLOAD */
+.upload-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 22px;
+    padding-left: 42px;
+}
+
+.upload-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.upload-group > label:first-child {
+    min-height: 38px;
+    margin-bottom: 8px;
+    color: var(--text-purple);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.upload-group input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.upload-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 125px;
+    padding: 12px;
+    border: 2px dashed #A49B82;
+    border-radius: 8px;
+    background: #E7E5D8;
+    color: var(--text-purple);
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.upload-box:hover {
+    background: #F1F0E5;
+    border-color: var(--purple-dark);
+}
+
+.upload-icon {
+    margin-bottom: 8px;
+    font-size: 27px;
+}
+
+.upload-title {
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.upload-hint {
+    color: #928B78;
+    font-size: 10px;
+}
+
+/* TAHAPAN VERIFIKASI */
+.stepper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin: 30px 15px 12px;
+}
+
+.step-point {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: center;
+    width: 90px;
+    color: var(--text-purple);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.dot {
+    width: 17px;
+    height: 17px;
+    margin-bottom: 9px;
+    border: 3px solid #D8D5C5;
+    border-radius: 50%;
+    background: #D8D5C5;
+}
+
+.step-point.active .dot {
+    border-color: var(--purple-dark);
+    background: var(--purple-dark);
+}
+
+.step-line {
+    flex: 1;
+    height: 3px;
+    margin-top: 7px;
+    background: #D8D5C5;
+}
+
+/* RESPONSIVE TABLET */
+@media screen and (max-width: 900px) {
+    .layout-wrapper {
+        grid-template-columns: 30% 70%;
+    }
+
+    .sidebar {
+        padding: 30px 15px;
+    }
+
+    .main-content {
+        padding: 30px 25px;
+    }
+
+    .upload-grid {
+        gap: 10px;
+        padding-left: 0;
+    }
+
+    .upload-group > label:first-child {
+        font-size: 11px;
+    }
+
+    .step-point {
+        width: 75px;
+        font-size: 10px;
+    }
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 600px) {
+    .layout-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        min-height: auto;
+        padding: 20px;
+    }
+
+    .brand-logo {
+        margin-bottom: 18px;
+        font-size: 29px;
+    }
+
+    .sidebar-menu {
+        width: 100%;
+    }
+
+    .menu-item {
+        max-width: 100%;
+    }
+
+    .main-content {
+        min-height: 100vh;
+        padding: 25px 18px;
+    }
+
+    .page-header h1 {
+        font-size: 24px;
+    }
+
+    .step-card {
+        padding: 15px;
+    }
+
+    .upload-grid {
+        grid-template-columns: 1fr;
+        padding-left: 0;
+    }
+
+    .upload-group > label:first-child {
+        min-height: auto;
+    }
+
+    .upload-box {
+        min-height: 110px;
+    }
+
+    .stepper {
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .step-point {
+        width: 65px;
+        font-size: 9px;
+    }
+
+    .step-line {
+        min-width: 8px;
+    }
+}
+
+/* HP KECIL */
+@media screen and (max-width: 360px) {
+    .main-content {
+        padding: 20px 12px;
+    }
+
+    .page-header h1 {
+        font-size: 21px;
+    }
+
+    .step-header h2 {
+        font-size: 14px;
+    }
+
+    .step-header p {
+        font-size: 10px;
+    }
+
+    .step-point {
+        width: 55px;
+        font-size: 8px;
+    }
+}

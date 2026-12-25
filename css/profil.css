@@ -3,29 +3,30 @@
    1. RESET DAN DASAR
 ================================= */
 
-
-html, body {
-    width: 100%;
-    min-height: 100%;
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Poppins', Arial, sans-serif;
     background: #ad78c7;
+    overflow-x: hidden;
 }
 
 main {
     display: flex;
     width: 100%;
     min-height: 100vh;
-    margin: 0;
-    padding: 0;
-    gap: 0;
     align-items: stretch;
 }
-
 
 /* =================================
    2. SIDEBAR
@@ -33,6 +34,7 @@ main {
 
 .sidebar {
     flex: 0 0 35%;
+    min-width: 250px;
     background-color: #62409f;
     color: white;
     padding: 35px 30px;
@@ -40,8 +42,8 @@ main {
 }
 
 .sidebar h2 {
-    font-size: 22px;
-    margin-bottom: 65px;
+    font-size: clamp(18px, 1.8vw, 22px);
+    margin-bottom: 55px;
 }
 
 .profile {
@@ -49,15 +51,15 @@ main {
 }
 
 .profile img {
-    width: 130px;
-    height: 130px;
+    width: clamp(80px, 10vw, 130px);
+    aspect-ratio: 1;
     border-radius: 50%;
     object-fit: cover;
 }
 
 .profile h3 {
     color: #d8ff00;
-    font-size: 20px;
+    font-size: clamp(16px, 1.7vw, 20px);
     margin-top: 15px;
 }
 
@@ -72,6 +74,7 @@ main {
 
 nav ul {
     list-style: none;
+    padding: 0;
 }
 
 nav li {
@@ -115,27 +118,24 @@ nav a:hover {
     flex: 1;
     min-width: 0;
     background-color: #ad78c7;
-    padding: 35px 45px;
-    position: relative;
+    padding: clamp(20px, 3.5vw, 45px);
 }
 
-/* HEADER KONTEN */
-
 .content-header {
-    margin-bottom: 45px;
+    margin-bottom: clamp(25px, 4vw, 45px);
 }
 
 .content-header h1 {
     color: #d8ff00;
-    font-size: 36px;
+    font-size: clamp(25px, 3vw, 36px);
     font-style: italic;
     text-align: right;
-    margin-bottom: 55px;
+    margin-bottom: clamp(30px, 4vw, 55px);
 }
 
 .content-header h2 {
     color: white;
-    font-size: 24px;
+    font-size: clamp(19px, 2vw, 24px);
 }
 
 /* =================================
@@ -146,11 +146,13 @@ form {
     display: flex;
     flex-direction: column;
     gap: 25px;
+    width: 100%;
 }
 
 fieldset {
     border: none;
     min-width: 0;
+    width: 100%;
 }
 
 legend {
@@ -165,7 +167,7 @@ legend {
 .form-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px 35px;
+    gap: 20px 30px;
 }
 
 /* INPUT DAN LABEL */
@@ -175,6 +177,7 @@ legend {
     flex-direction: column;
     gap: 8px;
     min-width: 0;
+    margin: 0;
 }
 
 .field label {
@@ -184,13 +187,15 @@ legend {
 }
 
 .field input {
+    display: block;
     width: 100%;
     min-width: 0;
-    height: 42px;
+    height: 44px;
     padding: 10px 12px;
     border: none;
     border-radius: 5px;
     background-color: white;
+    font-family: inherit;
     font-size: 13px;
 }
 
@@ -250,6 +255,7 @@ legend {
 
 .btn-add {
     align-self: flex-end;
+    padding: 10px 18px;
     background: white;
     color: #62409f;
     border: 2px solid #62409f;
@@ -269,16 +275,12 @@ legend {
 
 .password-section .field {
     display: grid;
-    grid-template-columns: 1fr 1.2fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
     align-items: center;
 }
 
-.password-section .field label {
-    font-size: 13px;
-}
-
 .password-section .field input {
-    height: 40px;
+    height: 42px;
 }
 
 /* =================================
@@ -295,7 +297,7 @@ legend {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #fff;
+    background: white;
     padding: 12px 15px;
     border-radius: 5px;
     gap: 15px;
@@ -322,6 +324,7 @@ legend {
     width: 20px;
     height: 20px;
     accent-color: #62409f;
+    flex-shrink: 0;
 }
 
 /* =================================
@@ -359,6 +362,7 @@ button {
     border: none;
     padding: 11px 20px;
     border-radius: 5px;
+    font-family: inherit;
     font-size: 12px;
     cursor: pointer;
     transition: 0.2s;
@@ -371,6 +375,7 @@ button:hover {
 .form-footer {
     display: flex;
     justify-content: flex-end;
+    flex-wrap: wrap;
     gap: 15px;
     margin-top: 25px;
 }
@@ -387,82 +392,98 @@ button:hover {
 }
 
 /* =================================
-   12. RESPONSIVE TABLET
+   12. RESPONSIVE LAPTOP KECIL
 ================================= */
 
-@media screen and (max-width: 900px) {
-
-    main {
-        width: 96%;
-        margin: 20px auto;
-        min-height: 600px;
-    }
-
+@media screen and (max-width: 1100px) {
     .sidebar {
-        flex-basis: 32%;
-        padding: 25px 15px;
-    }
-
-    .sidebar h2 {
-        font-size: 18px;
-        margin-bottom: 40px;
-    }
-
-    .profile img {
-        width: 100px;
-        height: 100px;
+        flex-basis: 30%;
+        min-width: 220px;
+        padding: 30px 20px;
     }
 
     .content {
-        padding: 25px;
-    }
-
-    .content-header h1 {
-        font-size: 28px;
-        margin-bottom: 40px;
-    }
-
-    .content-header h2 {
-        font-size: 20px;
+        padding: 30px;
     }
 
     .form-grid {
-        gap: 15px;
+        gap: 18px 20px;
     }
 }
 
 /* =================================
-   13. RESPONSIVE HP
+   13. RESPONSIVE TABLET
 ================================= */
 
-@media screen and (max-width: 600px) {
-
+@media screen and (max-width: 800px) {
     main {
-        width: 100%;
-        margin: 0;
         flex-direction: column;
     }
 
-    /* SIDEBAR MENJADI BAGIAN ATAS */
-
     .sidebar {
+        flex: none;
         width: 100%;
-        flex-basis: auto;
-        padding: 20px 15px;
+        min-width: 0;
+        padding: 25px 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .profile {
+        margin-bottom: 20px;
+    }
+
+    .profile img {
+        width: 85px;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav li {
+        flex: 1 1 150px;
+        margin: 0;
+    }
+
+    nav a {
+        padding: 12px 8px;
+    }
+
+    .logout {
+        margin-top: 20px;
+    }
+
+    .content {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .content-header h1 {
+        margin-bottom: 35px;
+    }
+}
+
+/* =================================
+   14. RESPONSIVE HP
+================================= */
+
+@media screen and (max-width: 600px) {
+    .sidebar {
+        padding: 22px 15px;
     }
 
     .sidebar h2 {
         font-size: 18px;
-        margin-bottom: 15px;
-    }
-
-    .profile {
-        margin-bottom: 15px;
     }
 
     .profile img {
         width: 75px;
-        height: 75px;
     }
 
     .profile h3 {
@@ -474,34 +495,21 @@ button:hover {
         font-size: 12px;
     }
 
-    /* NAVIGASI HORIZONTAL */
-
     nav ul {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
         gap: 8px;
     }
 
     nav li {
-        margin: 0;
-        flex: 1 1 130px;
+        flex: 1 1 120px;
     }
 
     nav a {
         font-size: 11px;
-        padding: 10px 5px;
+        padding: 10px 6px;
     }
-
-    .logout {
-        margin-top: 15px;
-    }
-
-    /* KONTEN */
 
     .content {
-        width: 100%;
-        padding: 25px 20px;
+        padding: 25px 18px;
     }
 
     .content-header {
@@ -510,22 +518,20 @@ button:hover {
 
     .content-header h1 {
         font-size: 26px;
-        margin-bottom: 35px;
+        margin-bottom: 30px;
     }
 
     .content-header h2 {
         font-size: 20px;
     }
 
-    /* FORM SATU KOLOM */
-
     .form-grid {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 17px;
     }
 
     .field input {
-        height: 42px;
+        height: 43px;
     }
 
     .password-section .field {
@@ -533,36 +539,39 @@ button:hover {
         gap: 8px;
     }
 
+    .photo-section figure {
+        margin-bottom: 12px;
+    }
+
     .toggle-field {
         padding: 12px;
     }
 
     .form-footer {
-        flex-wrap: wrap;
-        margin-top: 15px;
+        justify-content: stretch;
+        gap: 10px;
     }
 
     .form-footer button {
-        flex: 1;
+        flex: 1 1 120px;
     }
 }
 
 /* =================================
-   14. RESPONSIVE HP KECIL
+   15. RESPONSIVE HP KECIL
 ================================= */
 
-@media screen and (max-width: 360px) {
-
+@media screen and (max-width: 380px) {
     .content {
-        padding: 20px 14px;
+        padding: 22px 14px;
     }
 
     .content-header h1 {
-        font-size: 22px;
+        font-size: 23px;
     }
 
     .content-header h2 {
-        font-size: 17px;
+        font-size: 18px;
     }
 
     nav li {
@@ -570,7 +579,16 @@ button:hover {
     }
 
     .photo-section figure {
-        margin-bottom: 12px;
+        gap: 10px;
+    }
+
+    .photo-section figure img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .upload-button {
+        padding: 9px 13px;
     }
 
     .form-footer {
