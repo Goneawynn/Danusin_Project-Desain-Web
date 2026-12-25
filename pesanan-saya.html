@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesanan Saya — Danusin!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pesanan-saya.css">
+</head>
+<body>
+
+  <!-- Header Utama & Bilah Pencarian -->
+  <header class="site-header">
+    <nav class="top-bar" aria-label="Navigasi atas">
+      <a href="beranda.html" class="brand-logo">Danusin!</a>
+
+      <form class="search-form" action="#" method="get">
+        <label for="search-danusan" class="sr-only">Cari Danusan</label>
+        <input id="search-danusan" type="search" placeholder="Cari Danusan">
+        <button type="submit" aria-label="Cari">
+          <img src="gambar/ikon-cari.png" alt="Cari">
+        </button>
+      </form>
+
+      <ul class="top-actions">
+        <li>
+          <a href="notifikasi.html" class="icon-btn icon-btn--accent" aria-label="Notifikasi">
+            <img src="gambar/ikon-notif.png" alt="Notifikasi">
+          </a>
+        </li>
+        <li>
+          <a href="informasi-akun.html" class="profile-link" aria-label="Profil pengguna">
+            <img src="gambar/profil.png" alt="Foto profil">
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="page-main">
+    <section class="page-intro">
+      <h1>Pesanan Saya</h1>
+      <p>Lihat dan kelola pesanan Danusanmu disini</p>
+    </section>
+
+    <!-- Tab Status Pesanan -->
+    <nav class="status-tabs" aria-label="Filter status pesanan">
+      <ul>
+        <li><button type="button" class="tab-btn is-active">Semua</button></li>
+        <li><button type="button" class="tab-btn">PO dibuat</button></li>
+        <li><button type="button" class="tab-btn">Pengambilan PO</button></li>
+        <li><button type="button" class="tab-btn">Selesai</button></li>
+      </ul>
+    </nav>
+
+    <!-- Bilah Pencarian & Urutkan Tanggal -->
+    <section class="toolbar-card" aria-label="Pencarian dan pengurutan pesanan">
+      <form class="order-search-form" action="#" method="get">
+        <img src="gambar/ikon-cari.png" alt="Cari" class="icon-inline">
+        <label for="search-pesanan" class="sr-only">Cari pesanan</label>
+        <input id="search-pesanan" type="search" placeholder="Cari pesanan, Nama produk, atau Nama penjual...">
+      </form>
+
+      <button type="button" class="sort-btn">
+        <img src="gambar/ikon-kalender.png" alt="Kalender" class="icon-inline">
+        Urutkan Tanggal
+      </button>
+    </section>
+
+    <!-- Daftar Kartu Pesanan -->
+    <section class="orders-list" aria-label="Daftar pesanan">
+
+      <!-- Pesanan 1: Dimsum ayam (Pengambilan PO) -->
+      <article class="order-card">
+        <header class="order-id">
+          <h2>#DAN0002</h2>
+          <time datetime="2026-10-15">15 Okt 2026</time>
+        </header>
+
+        <figure class="order-thumb">
+          <img src="gambar/produk-dimsum.png" alt="Dimsum ayam">
+        </figure>
+
+        <section class="order-product">
+          <h3>Dimsum ayam</h3>
+          <p>2 Pcs</p>
+          <p class="order-price">Rp. 30.000</p>
+        </section>
+
+        <ol class="order-tracker" aria-label="Status pesanan Dimsum ayam">
+          <li class="tracker-step">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">PO dibuat</span>
+          </li>
+          <li class="tracker-step is-active">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">Pengambilan PO</span>
+          </li>
+          <li class="tracker-step">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">Selesai</span>
+          </li>
+        </ol>
+
+        <ul class="order-meta">
+          <li>
+            <img src="gambar/ikon-lokasi.png" alt="Lokasi" class="icon-meta">
+            <span><strong>Titik pickup</strong><br>Posko FT UNJ</span>
+          </li>
+          <li>
+            <img src="gambar/ikon-kalender.png" alt="Jadwal" class="icon-meta">
+            <span><strong>Jadwal pickup</strong><br>16 Okt 2026, 10-11 AM</span>
+          </li>
+          <li>
+            <button type="button" class="chat-seller-link">
+              <img src="gambar/ikon-chat.png" alt="Chat" class="icon-meta">
+              Chat Penjual
+            </button>
+          </li>
+        </ul>
+
+        <section class="order-action">
+          <a href="pesanan-selesai.html" class="detail-btn">Lihat detail</a>
+        </section>
+      </article>
+
+      <!-- Pesanan 2: Bolu ketan cheese (PO dibuat) -->
+      <article class="order-card">
+        <header class="order-id">
+          <h2>#DAN0003</h2>
+          <time datetime="2026-10-17">17 Okt 2026</time>
+        </header>
+
+        <figure class="order-thumb">
+          <img src="gambar/produk-bolu.png" alt="Bolu ketan cheese">
+        </figure>
+
+        <section class="order-product">
+          <h3>Bolu ketan cheese</h3>
+          <p>3 Pcs</p>
+          <p class="order-price">Rp. 15.000</p>
+        </section>
+
+        <ol class="order-tracker" aria-label="Status pesanan Bolu ketan cheese">
+          <li class="tracker-step is-active">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">PO dibuat</span>
+          </li>
+          <li class="tracker-step">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">Pengambilan PO</span>
+          </li>
+          <li class="tracker-step">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">Selesai</span>
+          </li>
+        </ol>
+
+        <ul class="order-meta">
+          <li>
+            <img src="gambar/ikon-lokasi.png" alt="Lokasi" class="icon-meta">
+            <span><strong>Titik pickup</strong><br>Lt.2 SFD UNJ</span>
+          </li>
+          <li>
+            <img src="gambar/ikon-kalender.png" alt="Jadwal" class="icon-meta">
+            <span><strong>Jadwal pickup</strong><br>18 Okt 2026, 1-3 PM</span>
+          </li>
+          <li>
+            <button type="button" class="chat-seller-link">
+              <img src="gambar/ikon-chat.png" alt="Chat" class="icon-meta">
+              Chat Penjual
+            </button>
+          </li>
+        </ul>
+
+        <section class="order-action">
+          <a href="pesanan-selesai.html" class="detail-btn">Lihat detail</a>
+        </section>
+      </article>
+
+      <!-- Pesanan 3: Saynana Original (Selesai) -->
+      <article class="order-card">
+        <header class="order-id">
+          <h2>#DAN0001</h2>
+          <time datetime="2026-10-03">3 Okt 2026</time>
+        </header>
+
+        <figure class="order-thumb">
+          <img src="gambar/saynana-produk.png" alt="Saynana Original">
+        </figure>
+
+        <section class="order-product">
+          <h3>Saynana Original</h3>
+          <p>1 Pcs</p>
+          <p class="order-price">Rp. 15.000</p>
+        </section>
+
+        <ol class="order-tracker" aria-label="Status pesanan Saynana Original">
+          <li class="tracker-step">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">PO dibuat</span>
+          </li>
+          <li class="tracker-step">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">Pengambilan PO</span>
+          </li>
+          <li class="tracker-step is-active">
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-text">Selesai</span>
+          </li>
+        </ol>
+
+        <ul class="order-meta">
+          <li>
+            <img src="gambar/ikon-lokasi.png" alt="Lokasi" class="icon-meta">
+            <span><strong>Titik pickup</strong><br>Lt.2 SFD UNJ</span>
+          </li>
+          <li>
+            <img src="gambar/ikon-kalender.png" alt="Jadwal" class="icon-meta">
+            <span><strong>Jadwal pickup</strong><br>4 Okt 2026, 10-11 PM</span>
+          </li>
+          <li>
+            <button type="button" class="chat-seller-link">
+              <img src="gambar/ikon-chat.png" alt="Chat" class="icon-meta">
+              Chat Penjual
+            </button>
+          </li>
+        </ul>
+
+        <section class="order-action">
+          <a href="pesanan-selesai.html" class="detail-btn">Lihat detail</a>
+        </section>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Tombol Chat Melayang -->
+  <button type="button" class="chat-fab" aria-label="Buka pesan">
+    <img src="gambar/ikon-chat.png" alt="Pesan">
+  </button>
+
+  <!-- Navigasi Bawah Melayang (Aktif di Pesanan Saya) -->
+  <nav class="floating-bottom-nav" aria-label="Navigasi bawah">
+    <ul>
+      <li>
+        <a href="beranda.html" class="bottom-nav-link">
+          <img src="gambar/ikon-beranda.png" alt="Beranda">
+          <span>Beranda</span>
+        </a>
+      </li>
+      <li>
+        <a href="pesanan-saya.html" class="bottom-nav-link is-active" aria-current="page">
+          <img src="gambar/ikon-pesanan-saya.png" alt="Pesanan Saya">
+          <span>Pesanan Saya</span>
+        </a>
+      </li>
+      <li>
+        <a href="dashboard-penjual.html" class="bottom-nav-link">
+          <img src="gambar/ikon-dashboard-penjual.png" alt="Dashboard Penjual">
+          <span>Dashboard Penjual</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <script>
+    const tabButtons = document.querySelectorAll('.tab-btn');
+
+    tabButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        tabButtons.forEach(function (item) {
+          item.classList.remove('is-active');
+        });
+        btn.classList.add('is-active');
+      });
+    });
+  </script>
+</body>
+</html>

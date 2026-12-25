@@ -407,7 +407,7 @@ button {
   left: 50%;
   transform: translateX(-50%);
   z-index: 1000;
-  background-color: var(--color-white);
+  background-color: var(--color-surface-lime);
   border: 2px solid var(--color-secondary);
   border-radius: var(--radius-pill);
   padding: 0.4rem 0.6rem;
