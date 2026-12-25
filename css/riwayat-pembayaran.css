@@ -1,78 +1,608 @@
 
-/* FONT UTAMA */
-body {
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --ungu-gelap: #6540A3;
+    --ungu-sidebar: #875BB5;
+    --ungu-teks: #4B2C7A;
+    --kuning-neon: #D5FF00;
+    --kuning-kartu: #FAFFBD;
+    --putih: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
 
-/* LOGO DANUSIN */
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--ungu-gelap);
+    color: var(--putih);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* =====================================
+   HALAMAN UTAMA
+===================================== */
+
+.page {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =====================================
+   LAYOUT UTAMA
+===================================== */
+
+.main-layout {
+    display: flex;
+    width: 100%;
+    flex: 1;
+    min-height: calc(100vh - 136px);
+    background-color: var(--ungu-gelap);
+}
+
+/* =====================================
+   SIDEBAR KIRI
+===================================== */
+
+.sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    background-color: var(--ungu-sidebar);
+
+    padding: 30px 34px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .brand {
-    font-size: 32px;
+    font-size: 25px;
+    font-weight: 800;
+    font-style: italic;
+    color: var(--kuning-neon);
+    text-decoration: none;
+
+    margin-bottom: 30px;
+    letter-spacing: -0.5px;
 }
 
-/* MENU SIDEBAR */
+.sidebar nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
 .sidebar nav a {
-    font-size: 13px;
+    display: block;
+    width: 100%;
+
+    background-color: var(--kuning-kartu);
+    color: var(--ungu-teks);
+
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 9px;
+    font-weight: 600;
+
+    padding: 7px 8px;
+    border-radius: 5px;
+
+    transition: 0.2s;
 }
 
-/* TOMBOL KEMBALI */
+.sidebar nav a:hover {
+    transform: translateY(-2px);
+}
+
+.sidebar nav a.menu-active {
+    background-color: var(--kuning-neon);
+}
+
+/* =====================================
+   KONTEN KANAN
+===================================== */
+
+.content {
+    flex: 1;
+    min-width: 0;
+
+    background-color: var(--ungu-gelap);
+
+    padding: 38px 18px 40px;
+}
+
+/* =====================================
+   HEADER PEMBAYARAN
+===================================== */
+
+.content-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+
+    margin-bottom: 8px;
+}
+
 .back-button {
-    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    background-color: var(--kuning-kartu);
+    color: var(--ungu-teks);
+
+    text-decoration: none;
+
+    font-size: 9px;
+    font-weight: 500;
+
+    padding: 5px 10px;
+    border-radius: 20px;
+
+    transition: 0.2s;
 }
 
-/* JUDUL PEMBAYARAN */
+.back-button:hover {
+    background-color: var(--kuning-neon);
+}
+
+.back-button span {
+    font-size: 13px;
+    line-height: 1;
+}
+
 .content-header h1 {
-    font-size: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--putih);
+}
+
+/* =====================================
+   DAFTAR TRANSAKSI
+===================================== */
+
+.transaction-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 100%;
+    max-width: 480px;
+}
+
+.transaction-card {
+    width: 100%;
+
+    background-color: var(--kuning-kartu);
+    color: var(--ungu-teks);
+
+    border-radius: 5px;
+    padding: 12px 24px;
 }
 
 /* TANGGAL TRANSAKSI */
+
 .transaction-date {
-    font-size: 11px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 7px;
+
+    font-size: 9px;
+    color: #A69AAB;
+}
+
+.transaction-date strong {
+    color: var(--ungu-teks);
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.transaction-date time {
+    font-size: 9px;
+}
+
+/* DETAIL TRANSAKSI */
+
+.transaction-detail {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 5px 0;
+}
+
+.transaction-detail + .transaction-detail {
+    margin-top: 3px;
+}
+
+/* AVATAR */
+
+.transaction-avatar {
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background-color: #D6C8EA;
+
+    color: var(--ungu-gelap);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 19px;
+    font-weight: 600;
 }
 
 /* NAMA PENERIMA */
+
+.transaction-name {
+    flex: 1;
+    min-width: 0;
+}
+
 .transaction-name h2 {
-    font-size: 12px;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--ungu-teks);
 }
 
 .transaction-name p {
-    font-size: 10px;
+    font-size: 8px;
+    color: #A69AAB;
 }
 
 /* NOMINAL TRANSAKSI */
+
+.transaction-amount {
+    text-align: right;
+    flex-shrink: 0;
+}
+
 .transaction-amount strong {
-    font-size: 12px;
+    display: block;
+
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--ungu-teks);
 }
 
 .transaction-amount p {
-    font-size: 10px;
+    font-size: 8px;
+    color: #A69AAB;
 }
 
-/* UKURAN HURUF AVATAR */
-.transaction-avatar {
-    font-size: 21px;
+/* =====================================
+   FOOTER
+===================================== */
+
+.site-footer {
+    width: 100%;
+    min-height: 136px;
+
+    background-color: var(--kuning-neon);
+    color: var(--ungu-teks);
+
+    padding: 20px 55px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
 }
 
-/* FOOTER */
+/* DESKRIPSI FOOTER */
+
+.footer-description {
+    max-width: 430px;
+}
+
 .footer-description h2 {
-    font-size: 28px;
+    font-size: 25px;
+    font-weight: 800;
+    font-style: italic;
+    color: var(--ungu-teks);
 }
 
 .footer-tagline {
-    font-size: 12px;
+    font-size: 10px;
+    font-style: italic;
+    font-weight: 500;
+    margin-bottom: 7px;
 }
 
 .footer-description > p:last-child {
-    font-size: 10px;
+    font-size: 9px;
+    line-height: 1.5;
+    color: #5B4A69;
+}
+
+/* DOWNLOAD APP */
+
+.footer-download {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 90px;
 }
 
 .footer-download h3 {
-    font-size: 10px;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--ungu-teks);
 }
 
 .footer-download p {
-    font-size: 10px;
+    font-size: 9px;
+    line-height: 1.3;
+    color: #5B4A69;
+    margin-bottom: 6px;
 }
 
 .store-button {
-    font-size: 9px;
+    display: block;
+    width: 78px;
+
+    background-color: #111111;
+    color: var(--putih);
+
+    text-decoration: none;
+    text-align: left;
+
+    font-size: 6px;
+    line-height: 1.3;
+    font-weight: 500;
+
+    padding: 5px 7px;
+    margin-bottom: 4px;
+
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.store-button:hover {
+    transform: translateY(-2px);
+    background-color: #333333;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 768px) {
+
+    .main-layout {
+        min-height: calc(100vh - 160px);
+    }
+
+    .sidebar {
+        width: 220px;
+        padding: 28px 18px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .content {
+        padding: 30px 16px;
+    }
+
+    .transaction-card {
+        padding: 12px 16px;
+    }
+
+    .site-footer {
+        padding: 22px 30px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE HP
+===================================== */
+
+@media (max-width: 480px) {
+
+    .main-layout {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    /* SIDEBAR */
+
+    .sidebar {
+        width: 100%;
+        padding: 18px 20px;
+
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .brand {
+        font-size: 23px;
+        margin-bottom: 0;
+    }
+
+    .sidebar nav {
+        width: auto;
+        flex: 1;
+        max-width: 180px;
+    }
+
+    .sidebar nav a {
+        width: 100%;
+        font-size: 9px;
+        padding: 8px 10px;
+    }
+
+    /* KONTEN */
+
+    .content {
+        width: 100%;
+        padding: 24px 16px 45px;
+    }
+
+    .content-header {
+        gap: 22px;
+        margin-bottom: 12px;
+    }
+
+    .content-header h1 {
+        font-size: 18px;
+    }
+
+    /* TRANSAKSI */
+
+    .transaction-list {
+        max-width: none;
+        gap: 12px;
+    }
+
+    .transaction-card {
+        padding: 14px 12px;
+    }
+
+    .transaction-date {
+        font-size: 9px;
+    }
+
+    .transaction-detail {
+        gap: 8px;
+    }
+
+    .transaction-avatar {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .transaction-name h2 {
+        font-size: 9px;
+    }
+
+    .transaction-name p {
+        font-size: 8px;
+    }
+
+    .transaction-amount strong {
+        font-size: 9px;
+    }
+
+    .transaction-amount p {
+        font-size: 8px;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+        min-height: auto;
+        padding: 25px 22px;
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+    .footer-description h2 {
+        font-size: 25px;
+    }
+
+    .footer-description > p:last-child {
+        font-size: 9px;
+    }
+
+    .footer-download {
+        width: 100%;
+    }
+
+    .footer-download h3 {
+        font-size: 11px;
+    }
+
+    .footer-download p {
+        font-size: 9px;
+    }
+
+    .store-button {
+        width: 110px;
+        font-size: 7px;
+    }
+}
+
+/* =====================================
+   HP SANGAT KECIL
+===================================== */
+
+@media (max-width: 360px) {
+
+    .sidebar {
+        padding: 16px 12px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .sidebar nav a {
+        font-size: 8px;
+    }
+
+    .content {
+        padding: 20px 12px 35px;
+    }
+
+    .transaction-card {
+        padding: 12px 9px;
+    }
+
+    .transaction-detail {
+        gap: 6px;
+    }
+
+    .transaction-avatar {
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
+    }
+
+    .transaction-name h2,
+    .transaction-amount strong {
+        font-size: 8px;
+    }
+
+    .site-footer {
+        padding: 22px 16px;
+    }
 }
