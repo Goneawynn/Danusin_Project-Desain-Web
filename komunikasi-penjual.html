@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komunikasi - Danus.In</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard-penjual.css">
+</head>
+<body class="seller-layout">
+
+  <aside class="seller-sidebar">
+    <p class="seller-brand">Danusin!</p>
+    <nav class="seller-nav" aria-label="Navigasi Penjual">
+      <a href="dashboard-penjual.html">Dashboard</a>
+      <a href="kelola-produk.html">Kelola Produk</a>
+      <a href="kelola-po.html">Kelola PO</a>
+      <a href="kelola-pemesanan.html">Kelola Pemesanan</a>
+      <a href="komunikasi-penjual.html" class="active" aria-current="page">Komunikasi</a>
+      <a href="laporan-penjualan.html">Laporan Penjualan</a>
+    </nav>
+  </aside>
+
+  <main class="seller-main">
+    <header class="seller-topbar">
+      <button type="button" class="btn-notif" title="Notifikasi" aria-label="Notifikasi">🔔</button>
+      <img src="img/Profile-Danus.In.jpeg" alt="Profil" class="avatar-user">
+    </header>
+
+    <header class="section-header-row">
+      <h1>Komunikasi</h1>
+    </header>
+
+    <section class="content-card-wrapper">
+      <section class="yellow-panel" aria-label="Area Komunikasi Penjual">
+        <section class="seller-chat-grid">
+          <aside class="seller-chat-sidebar" aria-label="Daftar Kontak">
+            <search class="seller-chat-search">
+              <input type="search" placeholder="Cari" aria-label="Cari kontak">
+            </search>
+
+            <ul class="seller-contact-list" style="list-style: none; padding: 0; margin: 0;">
+              <li class="seller-contact-item active">
+                <span class="seller-avatar-sm" aria-hidden="true">M</span>
+                <section class="seller-contact-meta">
+                  <header class="seller-contact-head">
+                    <strong class="seller-contact-name">Memet</strong>
+                    <time class="seller-contact-time">12.04</time>
+                  </header>
+                  <p class="seller-contact-msg">Okay kaa, terima kasih</p>
+                </section>
+              </li>
+
+              <li class="seller-contact-item">
+                <span class="seller-avatar-sm" aria-hidden="true">C</span>
+                <section class="seller-contact-meta">
+                  <header class="seller-contact-head">
+                    <strong class="seller-contact-name">Citra</strong>
+                    <time class="seller-contact-time">10.04</time>
+                  </header>
+                  <p class="seller-contact-msg">aku otw kak</p>
+                </section>
+              </li>
+
+              <li class="seller-contact-item">
+                <span class="seller-avatar-sm" aria-hidden="true">P</span>
+                <section class="seller-contact-meta">
+                  <header class="seller-contact-head">
+                    <strong class="seller-contact-name">Putri</strong>
+                    <time class="seller-contact-time">10.04</time>
+                  </header>
+                  <p class="seller-contact-msg">owalaa</p>
+                </section>
+              </li>
+
+              <li class="seller-contact-item">
+                <span class="seller-avatar-sm" aria-hidden="true">S</span>
+                <section class="seller-contact-meta">
+                  <header class="seller-contact-head">
+                    <strong class="seller-contact-name">Shifan</strong>
+                    <time class="seller-contact-time">13.00</time>
+                  </header>
+                  <p class="seller-contact-msg">ohh iya deh yaa</p>
+                </section>
+              </li>
+
+              <li class="seller-contact-item">
+                <span class="seller-avatar-sm" aria-hidden="true">N</span>
+                <section class="seller-contact-meta">
+                  <header class="seller-contact-head">
+                    <strong class="seller-contact-name">Nashwan</strong>
+                    <time class="seller-contact-time">09.35</time>
+                  </header>
+                  <p class="seller-contact-msg">Okeh</p>
+                </section>
+              </li>
+            </ul>
+          </aside>
+
+          <section class="seller-chat-room" aria-label="Ruang Obrolan dengan Memet">
+            <header class="seller-room-top">
+              <span class="seller-avatar-sm" aria-hidden="true">M</span>
+              <h3>Memet</h3>
+            </header>
+
+            <section class="seller-messages" aria-label="Daftar Pesan">
+              <article class="s-msg-row">
+                <span class="seller-avatar-sm" aria-hidden="true">M</span>
+                <p class="s-bubble purple">
+                  <span>Hallo kak, aku mau nanya, Saynana Cokelat masih ada?</span>
+                  <time class="s-time">12.00</time>
+                </p>
+              </article>
+
+              <article class="s-msg-row out">
+                <p class="s-bubble yellow">
+                  <span>Hallo, Saynana Cokelat masih ready kak!</span>
+                  <time class="s-time">12.01</time>
+                </p>
+                <img src="img/Profile-Danus.In.jpeg" alt="Penjual" class="s-avatar-out">
+              </article>
+
+              <article class="s-msg-row">
+                <span class="seller-avatar-sm" aria-hidden="true">M</span>
+                <p class="s-bubble purple">
+                  <span>Okay kaa, terima kasih</span>
+                  <time class="s-time">12.04</time>
+                </p>
+              </article>
+            </section>
+
+            <form class="seller-chat-input" onsubmit="return false;">
+              <input type="text" placeholder="ketik pesan..." aria-label="Ketik pesan">
+            </form>
+          </section>
+
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <nav class="bottom-nav-floating" aria-label="Navigasi Bawah">
+    <a href="index.html" class="bottom-nav-item">
+      <span class="nav-ico" aria-hidden="true">🏠</span>
+      <span>Beranda</span>
+    </a>
+    <a href="pesanan-saya.html" class="bottom-nav-item">
+      <span class="nav-ico" aria-hidden="true">📦</span>
+      <span>Pesanan Saya</span>
+    </a>
+    <a href="dashboard-penjual.html" class="bottom-nav-item active" aria-current="page">
+      <span class="nav-ico" aria-hidden="true">🏪</span>
+      <span>Dashboard Penjual</span>
+    </a>
+  </nav>
+
+</body>
+</html>

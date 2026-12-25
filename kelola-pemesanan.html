@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Pemesanan - Danus.In</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard-penjual.css">
+</head>
+<body class="seller-layout">
+
+  <aside class="seller-sidebar">
+    <p class="seller-brand">Danusin!</p>
+    <nav class="seller-nav" aria-label="Navigasi Penjual">
+      <a href="dashboard-penjual.html">Dashboard</a>
+      <a href="kelola-produk.html">Kelola Produk</a>
+      <a href="kelola-po.html">Kelola PO</a>
+      <a href="kelola-pemesanan.html" class="active" aria-current="page">Kelola Pemesanan</a>
+      <a href="komunikasi-penjual.html">Komunikasi</a>
+      <a href="laporan-penjualan.html">Laporan Penjualan</a>
+    </nav>
+  </aside>
+
+  <main class="seller-main">
+    <header class="seller-topbar">
+      <button type="button" class="btn-notif" title="Notifikasi" aria-label="Notifikasi">🔔</button>
+      <img src="img/Profile-Danus.In.jpeg" alt="Profil" class="avatar-user">
+    </header>
+
+    <header class="section-header-row">
+      <h1>Kelola Pesanan</h1>
+    </header>
+
+    <section class="content-card-wrapper">
+      <section class="yellow-panel">
+        <h2 class="product-panel-title">Pesanan Terbaru</h2>
+
+        <figure class="order-table-wrapper" style="margin: 0;">
+          <table class="order-table">
+            <thead>
+              <tr>
+                <th scope="col">No.<br>Pesanan</th>
+                <th scope="col">Produk</th>
+                <th scope="col">Pembeli</th>
+                <th scope="col">Total</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="order-id">#DN0126</td>
+                <td>Dimsum Ayam<br>(2 box)</td>
+                <td>Shifan</td>
+                <td class="order-total">Rp. 24.000</td>
+                <td><span class="status-pill konfirmasi">Pembayaran Dikonfirmasi</span></td>
+              </tr>
+              <tr>
+                <td class="order-id">#DN0226</td>
+                <td>Risol Mayo<br>(2 Pcs)</td>
+                <td>Citra</td>
+                <td class="order-total">Rp. 10.000</td>
+                <td><span class="status-pill selesai">Selesai</span></td>
+              </tr>
+              <tr>
+                <td class="order-id">#DN0326</td>
+                <td>Dimsum Ayam<br>(2 box)</td>
+                <td>Nashwan</td>
+                <td class="order-total">Rp. 24.000</td>
+                <td><span class="status-pill siap">Siap diambil</span></td>
+              </tr>
+              <tr>
+                <td class="order-id">#DN0426</td>
+                <td>Saynana<br>(2 Pcs)</td>
+                <td>Memet</td>
+                <td class="order-total">Rp. 30.000</td>
+                <td><span class="status-pill diproses">Diproses</span></td>
+              </tr>
+              <tr>
+                <td class="order-id">#DN0526</td>
+                <td>Dimsum Ayam<br>(2 box)</td>
+                <td>Putri</td>
+                <td class="order-total">Rp. 24.000</td>
+                <td><span class="status-pill menunggu">Menunggu Pembayaran</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </figure>
+
+        <footer class="table-footer-bar">
+          <p class="table-count-info">Menampilkan 5 dari 30 Pesanan</p>
+          <nav class="pagination-group" aria-label="Halaman Pesanan">
+            <a href="#" class="page-btn" aria-label="Sebelumnya"><</a>
+            <a href="#" class="page-btn active" aria-current="page">1</a>
+            <a href="#" class="page-btn">2</a>
+            <a href="#" class="page-btn">3</a>
+            <a href="#" class="page-btn">4</a>
+            <a href="#" class="page-btn">5</a>
+            <a href="#" class="page-btn">6</a>
+          </nav>
+        </footer>
+      </section>
+
+      <a href="chat-obrolan.html" class="floating-chat-btn" title="Obrolan" aria-label="Buka Obrolan">💬</a>
+    </section>
+  </main>
+
+  <nav class="bottom-nav-floating" aria-label="Navigasi Bawah">
+    <a href="index.html" class="bottom-nav-item">
+      <span class="nav-ico" aria-hidden="true">🏠</span>
+      <span>Beranda</span>
+    </a>
+    <a href="pesanan-saya.html" class="bottom-nav-item">
+      <span class="nav-ico" aria-hidden="true">📦</span>
+      <span>Pesanan Saya</span>
+    </a>
+    <a href="dashboard-penjual.html" class="bottom-nav-item active" aria-current="page">
+      <span class="nav-ico" aria-hidden="true">🏪</span>
+      <span>Dashboard Penjual</span>
+    </a>
+  </nav>
+
+</body>
+</html>

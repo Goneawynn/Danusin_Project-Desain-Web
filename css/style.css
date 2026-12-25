@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap');
+
+:root {
+  --ungu-gelap: #58368E;
+  --ungu-sidebar: #7A4EB3;
+  --ungu-teks: #4B2C7A;
+  --ungu-badge: #D6C8EA;
+  --kuning-neon: #D5FF00;
+  --kuning-kartu: #F9FBB2;
+  --putih: #FFFFFF;
+  --abu-upload: #D9D9D9;
+  --abu-titik: #D1D5DB;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--ungu-gelap);
+  color: var(--putih);
+  min-height: 100vh;
+}

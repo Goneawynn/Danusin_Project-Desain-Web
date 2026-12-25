@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obrolan Komunitas - Danus.In</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+
+  <header class="chat-topbar">
+    <section class="topbar-left">
+      <a href="dashboard-penjual.html" class="btn-kembali">
+        <span class="icon-panah" aria-hidden="true">←</span> Kembali
+      </a>
+      <p class="brand-logo-top">Danusin!</p>
+    </section>
+    <section class="topbar-right">
+      <button type="button" class="btn-notif" title="Notifikasi" aria-label="Notifikasi">🔔</button>
+      <!-- FOTO PROFIL KARAKTER CEWEK UNJ POJOK KANAN ATAS -->
+      <img src="img/Profile-Danus.In.jpeg" alt="Profil" class="avatar-user">
+    </section>
+  </header>
+
+  <section class="chat-container">
+    
+    <nav class="chat-nav-icons" aria-label="Navigasi Obrolan">
+      <a href="chat-obrolan.html" class="nav-icon-btn" title="Obrolan" aria-label="Obrolan">💬</a>
+      <a href="chat-komunitas.html" class="nav-icon-btn active" title="Komunitas" aria-label="Komunitas" aria-current="page">👥</a>
+    </nav>
+
+    <aside class="chat-list-panel" aria-label="Daftar Komunitas">
+      <h1 class="panel-title">Komunitas</h1>
+      <search class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" placeholder="Cari" aria-label="Cari komunitas">
+      </search>
+
+      <ul class="contact-list" style="list-style: none; padding: 0; margin: 0;">
+        <li class="contact-item">
+          <span class="avatar-circle" aria-hidden="true">👥</span>
+          <section class="contact-info">
+            <header class="contact-top">
+              <strong class="contact-name">Komunitas Baru</strong>
+            </header>
+          </section>
+        </li>
+
+        <li class="contact-item">
+          <span class="avatar-circle" aria-hidden="true">P</span>
+          <section class="contact-info">
+            <header class="contact-top">
+              <strong class="contact-name">PKMP PTIK 2026</strong>
+              <time class="contact-time" datetime="2026-10-25">25/10/2026</time>
+            </header>
+            <p class="contact-preview">Selamat Datang di Komunitas!</p>
+          </section>
+        </li>
+      </ul>
+    </aside>
+
+    <main class="chat-room-panel">
+      <header class="room-header">
+        <span class="avatar-circle" aria-hidden="true">P</span>
+        <h2>PKMP PTIK 2026</h2>
+      </header>
+
+      <section class="messages-area" aria-label="Riwayat Pesan">
+        <!-- Pengumuman 1 -->
+        <article class="msg-row outgoing">
+          <p class="bubble yellow">
+            <span>Hallo, selamat siang teman-teman, untuk pengambilan PO sudah bisa diambil dari jam 12.00 – 13.00 yaa</span>
+            <time class="bubble-time">12.01</time>
+          </p>
+          <img src="img/Profile-Danus.In.jpeg" alt="Avatar" class="avatar-user">
+        </article>
+
+        <article class="msg-row outgoing" style="padding-right: 50px;">
+          <p class="bubble yellow">
+            <span>Untuk tikumnya berada di bundaran SFD lt 1, yukk segera merapat!!</span>
+            <time class="bubble-time">12.02</time>
+          </p>
+        </article>
+      </section>
+
+      <form class="chat-input-bar" onsubmit="return false;">
+        <input type="text" placeholder="ketik pesan..." aria-label="Ketik pesan">
+      </form>
+    </main>
+
+  </section>
+</body>
+</html>

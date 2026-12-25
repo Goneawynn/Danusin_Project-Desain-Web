@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola PO - Danus.In</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard-penjual.css">
+</head>
+<body class="seller-layout">
+
+  <aside class="seller-sidebar">
+    <p class="seller-brand">Danusin!</p>
+    <nav class="seller-nav" aria-label="Navigasi Penjual">
+      <a href="dashboard-penjual.html">Dashboard</a>
+      <a href="kelola-produk.html">Kelola Produk</a>
+      <a href="kelola-po.html" class="active" aria-current="page">Kelola PO</a>
+      <a href="kelola-pemesanan.html">Kelola Pemesanan</a>
+      <a href="komunikasi-penjual.html">Komunikasi</a>
+      <a href="laporan-penjualan.html">Laporan Penjualan</a>
+    </nav>
+  </aside>
+
+  <main class="seller-main">
+    <header class="seller-topbar">
+      <button type="button" class="btn-notif" title="Notifikasi" aria-label="Notifikasi">🔔</button>
+      <img src="img/Profile-Danus.In.jpeg" alt="Profil" class="avatar-user">
+    </header>
+
+    <header class="section-header-row">
+      <h1>Kelola PO</h1>
+      <a href="#" class="link-lihat-semua">Lihat Semua</a>
+    </header>
+
+    <section class="content-card-wrapper">
+      <section class="yellow-panel">
+        <h2 class="product-panel-title">Produk Saya</h2>
+        <p class="panel-subtitle">Aktifkan atau nonaktifkan pre-order status produkmu.</p>
+
+        <ul class="product-list" style="list-style: none; padding: 0; margin: 0;">
+          <li class="product-row">
+            <article class="product-info-left">
+              <img src="img/dimsum-ayam.png" alt="Dimsum Ayam" class="product-thumb">
+              <section class="product-details">
+                <h3>Dimsum Ayam</h3>
+                <p class="product-price">Rp. 15.000</p>
+                <p class="stock-status-row">
+                  <span class="product-stock">📦 Stok 5</span>
+                  <span class="po-badge active">
+                    <span class="po-dot-icon" aria-hidden="true">✓</span> PO Aktif
+                  </span>
+                </p>
+              </section>
+            </article>
+            <label class="po-switch">
+              <input type="checkbox" checked aria-label="Status PO Dimsum Ayam">
+              <span class="po-slider"></span>
+            </label>
+          </li>
+
+          <li class="product-row">
+            <article class="product-info-left">
+              <img src="img/risol-mayo.png" alt="Risol Mayo" class="product-thumb">
+              <section class="product-details">
+                <h3>Risol Mayo</h3>
+                <p class="product-price">Rp. 5.000</p>
+                <p class="stock-status-row">
+                  <span class="product-stock">📦 Stok 2</span>
+                  <span class="po-badge inactive">
+                    <span class="po-dot-icon" aria-hidden="true">−</span> PO Tidak Aktif
+                  </span>
+                </p>
+              </section>
+            </article>
+            <label class="po-switch">
+              <input type="checkbox" aria-label="Status PO Risol Mayo">
+              <span class="po-slider"></span>
+            </label>
+          </li>
+
+          <li class="product-row">
+            <article class="product-info-left">
+              <img src="img/bolu-ketan.png" alt="Bolu Keju Ketan hitam" class="product-thumb">
+              <section class="product-details">
+                <h3>Bolu Keju Ketan hitam</h3>
+                <p class="product-price">Rp. 6.000</p>
+                <p class="stock-status-row">
+                  <span class="product-stock">📦 Stok 2</span>
+                  <span class="po-badge active">
+                    <span class="po-dot-icon" aria-hidden="true">✓</span> PO Aktif
+                  </span>
+                </p>
+              </section>
+            </article>
+            <label class="po-switch">
+              <input type="checkbox" checked aria-label="Status PO Bolu Keju Ketan hitam">
+              <span class="po-slider"></span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <a href="chat-obrolan.html" class="floating-chat-btn" title="Obrolan" aria-label="Buka Obrolan">💬</a>
+    </section>
+  </main>
+
+  <nav class="bottom-nav-floating" aria-label="Navigasi Bawah">
+    <a href="index.html" class="bottom-nav-item">
+      <span class="nav-ico" aria-hidden="true">🏠</span>
+      <span>Beranda</span>
+    </a>
+    <a href="pesanan-saya.html" class="bottom-nav-item">
+      <span class="nav-ico" aria-hidden="true">📦</span>
+      <span>Pesanan Saya</span>
+    </a>
+    <a href="dashboard-penjual.html" class="bottom-nav-item active" aria-current="page">
+      <span class="nav-ico" aria-hidden="true">🏪</span>
+      <span>Dashboard Penjual</span>
+    </a>
+  </nav>
+
+</body>
+</html>
